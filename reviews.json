@@ -1,5 +1,41 @@
 [
   {
+    "AppName": "mywingo",
+    "Provider": "wingo",
+    "AppID": "1673683621",
+    "ReviewID": "14840699873",
+    "UserName": "/\\/\\artin",
+    "Score": "1",
+    "Date": "2026-11-27T04:55:50-07:00",
+    "Title": "Identity Monitor funktioniert nicht",
+    "Content": "Trotzdem zahle ich mehr im Monat. 👎",
+    "AppVersion": "12.0.1"
+  },
+  {
+    "AppName": "blue tv",
+    "Provider": "swisscom",
+    "AppID": "798597407",
+    "ReviewID": "14840510861",
+    "UserName": "Cool0155",
+    "Score": "4",
+    "Date": "2026-11-27T03:56:01-07:00",
+    "Title": "Swisscom Blue TV - pourquoi certaines émissions « sautent-elles » ?",
+    "Content": "Il est fréquent lorsque nous regardons (en différé sur iPad) la Matinale ou le 12h30 sur RT+ que l’émission « saute » tout d’un coup à l’émission suivante prévue au programme. Pourquoi ? Il arrive également lorsque nous regardons (en différé sur iPad) la Matinale que l’émission se stoppe et qu’il nous faille revenir un pas en arrière pour appuyer sur « continuer à regarder ». Pourquoi ? Ce serait très agréable que ces problèmes qui durent depuis fort longtemps  soient résolus.",
+    "AppVersion": "8.11.0"
+  },
+  {
+    "AppName": "mysunrise",
+    "Provider": "sunrise",
+    "AppID": "466738063",
+    "ReviewID": "14839866242",
+    "UserName": "andymaxkat123456789",
+    "Score": "1",
+    "Date": "2026-11-26T23:43:01-07:00",
+    "Title": "Frais rappel",
+    "Content": "Escroc ou mafia",
+    "AppVersion": "7.6.63"
+  },
+  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -286,30 +322,6 @@
     "Title": "Wieso muss immer wieder geschraubt wird",
     "Content": "Das APP funktionierte bis zum letzte Update im November 2026 sehr gut. Wieso muss die IT auf der ganzen Welt immer wieder an der Technik schrauben, was ändern wenn alles gut geht.\nAber der Kundenservice funktioniert und nimmt die Kunden ernst, danke…..daher Korrektur auf 4 Sterne 😉",
     "AppVersion": "11.35.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14805132868",
-    "UserName": "sh4jit",
-    "Score": "3",
-    "Date": "2026-11-18T07:03:32-07:00",
-    "Title": "use case bug",
-    "Content": "Problem with salt account and two authentication: changing mobile number in subscription does not seem to reset two way authentication. in this case the old number is still saved to receive the code for login. but since the client has no access to the old number hes pretty much stuck. I was just a victim of it but luckily salt support was here to reset two authentication :)",
-    "AppVersion": "1.37.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14803981289",
-    "UserName": "fürstbaum",
-    "Score": "2",
-    "Date": "2026-11-18T00:19:17-07:00",
-    "Title": "Fehler in der app",
-    "Content": "In der App funktionieren sämtliche wichtigen Funktionen nicht wie z.b. Abrufen von Belegen, Rechnungen, Zusatzfunktion und Aufstellung der monatlichen Gebühr oben rechts.",
-    "AppVersion": "1.37.1"
   },
   {
     "AppName": "yallo tv",
@@ -1008,18 +1020,6 @@
     "AppVersion": "8.10.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14669502885",
-    "UserName": "Nervifant",
-    "Score": "1",
-    "Date": "2026-10-15T06:21:20-07:00",
-    "Title": "Es nervt",
-    "Content": "Es nervt, zuerst gefühlt 100 fragen beantworten zu müssen bevor man die App überhaupt nutzen kann…",
-    "AppVersion": "1.35.0"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -1078,18 +1078,6 @@
     "Title": "garbage",
     "Content": "ill vibe code a better app",
     "AppVersion": "11.34.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14662417207",
-    "UserName": "Huseyinbabam",
-    "Score": "5",
-    "Date": "2026-10-13T09:54:50-07:00",
-    "Title": "Huseyin",
-    "Content": "Çok neğendım",
-    "AppVersion": "1.35.0"
   },
   {
     "AppName": "sunrise tv",
@@ -1356,18 +1344,6 @@
     "AppVersion": "11.19.3"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14619123464",
-    "UserName": "BasedOpinion",
-    "Score": "4",
-    "Date": "2026-10-02T07:41:38-07:00",
-    "Title": "Na ja",
-    "Content": "Die App ist eigentlich okay, wenn man jedoch eine Prepaid Nummer bei Salt hat, wird ganz oft Geld abgebucht und es ist nicht klar, wie und warum das geschehen ist. mobile Daten wurden nie genutzt, Anrufe und SMS sehr selten. Wenn ich mal Geld aufgeladen habe, war das 1-2 Monate später weg und in der App war nicht klar, wo das Geld hin ist. Denn schaut man sich die Historie an, hätte ich eigentlich noch viel Guthaben übrig haben müssen…\n\nIch habe mein Prepaid Nummer daher zu einem anderen Anbieter gewechselt.",
-    "AppVersion": "1.34.0"
-  },
-  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -1620,18 +1596,6 @@
     "AppVersion": "8.9.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14587192592",
-    "UserName": "Baas93",
-    "Score": "5",
-    "Date": "2026-09-24T03:01:26-07:00",
-    "Title": "Hilfe",
-    "Content": "Lob an den Support",
-    "AppVersion": "1.34.0"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -1764,18 +1728,6 @@
     "AppVersion": "2.9.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14563094309",
-    "UserName": "Alain Martin",
-    "Score": "1",
-    "Date": "2026-09-17T22:51:43-07:00",
-    "Title": "Inopérante",
-    "Content": "Impossible d’associer mes comptes Salt home et Salt mobile: une erreur récurrente bloque le processus lors de l’association des comptes…",
-    "AppVersion": "1.34.0"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -1848,18 +1800,6 @@
     "AppVersion": "8.9.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14537703205",
-    "UserName": "Gfrjndrazbzol",
-    "Score": "1",
-    "Date": "2026-09-11T09:41:51-07:00",
-    "Title": "App funktioniert nich",
-    "Content": "Leider seit bald 3 Wochen so dass ich in der App keine Infos zu meinem Abo mehr einsehen kann. Wenn ich eine Verknüpfung machen möchte, kommt immer dass ein „fehler aufgetreten“ ist. Laut Verkauf im Store muss ich warten bis ein Update stattfindet, warte sehnlichst darauf.",
-    "AppVersion": "1.34.0"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -1918,18 +1858,6 @@
     "Title": "Profile",
     "Content": "Leider gibt es keine Möglichkeit sich mit mehreren Profile anzumelden .",
     "AppVersion": "11.33.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14528163999",
-    "UserName": "Soohie1234xzyhbuop",
-    "Score": "1",
-    "Date": "2026-09-09T00:08:51-07:00",
-    "Title": "Schlechtester Anbieter mit  unglaublich vielen versteckten Kosten!",
-    "Content": "Zum beispiel werden roaming packages (10CHF pro Tag) automatisch aktiviert! Ganz automatisch wird jeglicher Extra Service den man NIE BRAUCHT aktiviert und vertechnet! Absolut schlechte Firma!",
-    "AppVersion": "1.34.0"
   },
   {
     "AppName": "mysunrise",
@@ -2148,18 +2076,6 @@
     "AppVersion": "2.12.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14470858398",
-    "UserName": "yt_09",
-    "Score": "2",
-    "Date": "2026-08-25T08:55:14-07:00",
-    "Title": "unklar",
-    "Content": "falsche versprechungen, unklare knformationen, unerwartete kosten, lock angebote",
-    "AppVersion": "1.34.0"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -2218,18 +2134,6 @@
     "Title": "Kategorien mit nervigen Zusatzanzeigen",
     "Content": "Seit letzdem Update kommen mir die Kategorien (Filme etc.) vor wie Werbeplattformen für die kostenpflichtigen Zusatzangebote. Filme regulärer Sender eine Linie. Darunter Blueplay und Blue Super Max. Für alle ohne Zusatzabo einfach nur nervig.\nDas kann man doch so designen dass die Zusatz Rubriken nur angezeigt werden wenn sie der Kunde abonniert hat !",
     "AppVersion": "8.8.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14466498647",
-    "UserName": "Red Bull Special Edition 25/26",
-    "Score": "1",
-    "Date": "2026-08-24T06:45:11-07:00",
-    "Title": "es wäre auch sinnvoll wenn man über die MySalt App Kündigen könnte oder auch die Erinnerung per Push",
-    "Content": "es wäre schön wenn man über MySalt App auch Kündigen könnte anstatt per Telefon erledigen. und bevor man Neue Vertrag abschliessen muss wäre auch sinnvoll per Push Benachrichtigung zu werden z.B Abo Verlängern muss wie früher hat man sms erhalten.",
-    "AppVersion": "1.34.0"
   },
   {
     "AppName": "mywingo",
@@ -2568,18 +2472,6 @@
     "AppVersion": "11.0.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14405648428",
-    "UserName": "Larissa Huber",
-    "Score": "1",
-    "Date": "2026-08-09T00:08:27-07:00",
-    "Title": "FaceID für eine SimApp",
-    "Content": "Es gibt Banken die nicht FaceID verlangen aber Salt schon? Und wenn man keinen FaceID auf dem Handy hat kann man die App nicht nützen.. 💀🤡",
-    "AppVersion": "1.34.0"
-  },
-  {
     "AppName": "mywingo",
     "Provider": "wingo",
     "AppID": "1673683621",
@@ -2842,18 +2734,6 @@
     "Title": "Nicht praktisch",
     "Content": "Mühsames Login, das dauernd wiederholt werden muss und Datenverbrauch / Roaming nicht integriert - muss erneut und jedesmal komplett neu angemeldet werden. Diese App ist tiefe 90er-Jahre, das müsste besser möglich sein.",
     "AppVersion": "11.31.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14344207180",
-    "UserName": "Abdi😍😍😍",
-    "Score": "5",
-    "Date": "2026-07-24T15:51:42-07:00",
-    "Title": "Salt",
-    "Content": "Very Good 👍",
-    "AppVersion": "1.33.0"
   },
   {
     "AppName": "myswisscom",
@@ -3180,18 +3060,6 @@
     "AppVersion": "5.2"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14267729100",
-    "UserName": "golderner Ninja",
-    "Score": "4",
-    "Date": "2026-07-05T15:43:10-07:00",
-    "Title": "Gute App, aber Roaming könnte übersichtlicher sein",
-    "Content": "Ich bin mit der MySalt-App zufrieden, habe aber einen Verbesserungsvorschlag. Es wäre sehr hilfreich, wenn in der App alle Länder direkt aufgelistet würden, die zum Europa-Roaming und zum Travel-Roaming gehören. Momentan muss man lange suchen und oft ist nicht klar, ob ein bestimmtes Land zum Europa- oder Travel-Paket zählt. Eine übersichtliche Länderliste direkt in der App würde die Nutzung deutlich einfacher machen und Missverständnisse vermeiden. Ich hoffe, dass dieses Feature in einem zukünftigen Update hinzugefügt wird.\n\nDas ist freundlich, konstruktiv und beschreibt genau das Problem.",
-    "AppVersion": "1.32.0"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -3274,18 +3142,6 @@
     "Title": "Schlecht!!!!",
     "Content": "Ganz schlechte App\nPlötzlich kommt nur noch: Hoppla da ist was schief gelaufen… \nMiese Bildqualität \nAmateurhafte Programmierung",
     "AppVersion": "10.0.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14254586582",
-    "UserName": "Abrac adabrant",
-    "Score": "5",
-    "Date": "2026-07-02T10:19:05-07:00",
-    "Title": "Simple",
-    "Content": "🤙",
-    "AppVersion": "1.32.0"
   },
   {
     "AppName": "wingo tv",
@@ -3406,18 +3262,6 @@
     "Title": "Störung der Anzeige",
     "Content": "Seit der Neulancierung werden dauerhaft 6 ungelesene Nachrichten rot angezeigt. Obwohl längst gelesen.",
     "AppVersion": "11.30.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14215509361",
-    "UserName": "LesPars",
-    "Score": "5",
-    "Date": "2026-06-22T22:13:46-07:00",
-    "Title": "Satisfaction",
-    "Content": "Bonjour, \nToujours à notre écoute,très bon service et toujours le sourire.\n\nMeilleures salutations et bonne journée.\nLiliane Favre.",
-    "AppVersion": "1.31.2"
   },
   {
     "AppName": "salt tv",
@@ -3660,18 +3504,6 @@
     "AppVersion": "7.6.47"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14157829553",
-    "UserName": "Muhammed Minteh",
-    "Score": "5",
-    "Date": "2026-06-08T03:25:44-07:00",
-    "Title": "Review",
-    "Content": "Satisfied client",
-    "AppVersion": "1.31.2"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -3804,18 +3636,6 @@
     "AppVersion": "8.8.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14132743398",
-    "UserName": "aidualc rellüm",
-    "Score": "3",
-    "Date": "2026-06-01T14:13:57-07:00",
-    "Title": "Aktualisieren",
-    "Content": "Hat immer funktioniert, jetzt muss ich die App aktualisieren und ich finde nicht heraus wie?",
-    "AppVersion": "1.30.0"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -3826,42 +3646,6 @@
     "Title": "Extrem schlechte Kundendienstleistungen",
     "Content": "Wir haben unser Lehrgeld bezahlt und sind froh, endlich wieder von Sunrise losgekommen zu sein. Nie mehr wieder…",
     "AppVersion": "7.6.46"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14131891533",
-    "UserName": "p_cal",
-    "Score": "2",
-    "Date": "2026-06-01T09:46:46-07:00",
-    "Title": "Kein Update funktioniert",
-    "Content": "Es heisst immer, aktualisieren…. Geht aber nicht.",
-    "AppVersion": "1.30.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14130962390",
-    "UserName": "shpressa2",
-    "Score": "5",
-    "Date": "2026-06-01T05:11:57-07:00",
-    "Title": "Sig",
-    "Content": "Buino",
-    "AppVersion": "1.30.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14130195406",
-    "UserName": "Bananagirl2013",
-    "Score": "1",
-    "Date": "2026-06-01T00:01:54-07:00",
-    "Title": "can't open app",
-    "Content": "tells me to update app but already updated it. please fix",
-    "AppVersion": "1.30.0"
   },
   {
     "AppName": "sunrise tv",
@@ -4116,18 +3900,6 @@
     "AppVersion": "7.6.45"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14077450066",
-    "UserName": "eloludi92",
-    "Score": "5",
-    "Date": "2026-05-17T23:34:58-07:00",
-    "Title": "Satisfaite",
-    "Content": "Très bien",
-    "AppVersion": "1.30.0"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -4186,18 +3958,6 @@
     "Title": "Terrible customer service and app doesn’t work",
     "Content": "Can login to account on the app, but cannot access the app. You pay the money, but they have deadend customer service with an AI app then tell you to fill in a form or call but no one there to help. The focus is clearly on margins not customers. Used to be best in class in Switzerland. They’ve fallen a long way.",
     "AppVersion": "3.2613.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14071738489",
-    "UserName": "Mimiclécla",
-    "Score": "5",
-    "Date": "2026-05-16T10:17:36-07:00",
-    "Title": "Qualité de l’abonnement",
-    "Content": "Abonnement parfait pour moi. A la hauteur de mes attentes et des promesses de SALT.",
-    "AppVersion": "1.30.0"
   },
   {
     "AppName": "mywingo",
@@ -4536,18 +4296,6 @@
     "AppVersion": "5.26.14007"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14015647475",
-    "UserName": "Agit B.",
-    "Score": "1",
-    "Date": "2026-05-01T01:41:33-07:00",
-    "Title": "Assurance-telefone",
-    "Content": "J'ai acheté un téléphone dans votre agence de Sierre, dans le canton du Valais, avec une facture. J'avais souscrit une assurance lors de l'achat. Lorsque le téléphone est tombé en panne, je l'ai rapporté, mais ils avaient supprimé mon assurance de leur système. Ils ont effacé l'assurance mentionnée dans mon contrat. Lorsque je les ai informés que j'engagerais des poursuites judiciaires et qu'il s'agissait d'une fraude, ils ont réintégré l'assurance le lendemain. De plus, ils se montrent totalement incompétents lorsque nous les contactons concernant le téléphone et la facture. Plus d'un mois s'est écoulé et je n'ai toujours pas reçu mon téléphone. Ils restent également injoignables lorsque j'essaie de les joindre. Si la situation persiste, je changerai immédiatement de carte SIM. Je conseillerai également à tous mes proches de faire de même.",
-    "AppVersion": "1.30.0"
-  },
-  {
     "AppName": "spusu",
     "Provider": "spusu",
     "AppID": "6473386899",
@@ -4606,18 +4354,6 @@
     "Title": "U",
     "Content": "Comoda e veloce",
     "AppVersion": "5.26.14007"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "14012808919",
-    "UserName": "Yurekli57",
-    "Score": "1",
-    "Date": "2026-04-30T06:45:43-07:00",
-    "Title": "App funktioniert nicht",
-    "Content": "Seit dem aktualisieren funktioniert app nicht mehr",
-    "AppVersion": "1.30.0"
   },
   {
     "AppName": "my yallo",
@@ -4944,18 +4680,6 @@
     "AppVersion": "7.6.41"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13961250000",
-    "UserName": "BestValhein",
-    "Score": "1",
-    "Date": "2026-04-15T10:57:41-07:00",
-    "Title": "Katastrophe",
-    "Content": "Weder mobil Internet noch Fiber Internet ist gut👎👎👎🤮 Ich empfehle keinem niemals aber niemals zu kaufen. Und glaubed kein Angebote.. besser zu Swisscom oder Sunrise..",
-    "AppVersion": "1.29.1"
-  },
-  {
     "AppName": "salt tv",
     "Provider": "salt",
     "AppID": "1258680285",
@@ -5052,18 +4776,6 @@
     "AppVersion": "5.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13951588369",
-    "UserName": "MickyNRV",
-    "Score": "2",
-    "Date": "2026-04-12T15:01:58-07:00",
-    "Title": "Problème de connexion avec le wi-fi pour mon téléphone iPhone 17 pro",
-    "Content": "Le problème a été résolu donc\nMerci beaucoup\nSalutations",
-    "AppVersion": "1.29.1"
-  },
-  {
     "AppName": "salt tv",
     "Provider": "salt",
     "AppID": "1258680285",
@@ -5112,30 +4824,6 @@
     "AppVersion": "3.2609.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13935798164",
-    "UserName": "MB-zh",
-    "Score": "2",
-    "Date": "2026-04-08T06:53:29-07:00",
-    "Title": "Ist ok aber...",
-    "Content": "Die App ist in Ordnung, das Wichtigste ist drin. Die Daten zur Nutzung werden bei mir allerdings falsch angegeben, z.B. kumuliert sich die Dauer der Anrufe und die Anzahl der SMS über die Abrechnungsperiode hinaus, anstatt bei neuer Abrechnungsperiode zurückgesetzt zu werden. Das Problem besteht schon seit über einem Jahr! Gerade im Ausland ist das ärgerlich.",
-    "AppVersion": "1.29.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13932509166",
-    "UserName": "Jürg10",
-    "Score": "5",
-    "Date": "2026-04-07T08:09:11-07:00",
-    "Title": "SAlt Glasfaser Box",
-    "Content": "Senden an neue Adresse hat gut geklappt",
-    "AppVersion": "1.29.1"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -5170,18 +4858,6 @@
     "Title": "Unter aller Sau",
     "Content": "Login funktioniert die Hälfte der Zeit nicht, dann will man Passwort zurücksetzen und ist man eine Weile blockiert und zack kassiert man 40chf Busse weil man nicht rechtzeitig zahlen konnte. Eine Abzocke ist das.",
     "AppVersion": "5.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13926386822",
-    "UserName": "siouxine",
-    "Score": "1",
-    "Date": "2026-04-05T13:27:26-07:00",
-    "Title": "Ipad",
-    "Content": "Leider klappt es bei meinem Ipad nicht. Kann es nicht öffnen..\nHabe die App gelöscht , neu installiert - keine Chance.",
-    "AppVersion": "1.29.1"
   },
   {
     "AppName": "mywingo",
@@ -5304,18 +4980,6 @@
     "AppVersion": "9.0.4"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13910906186",
-    "UserName": "Dykon1977",
-    "Score": "1",
-    "Date": "2026-04-01T07:48:27-07:00",
-    "Title": "Beug",
-    "Content": "L'appel beug !",
-    "AppVersion": "1.29.0"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -5400,18 +5064,6 @@
     "AppVersion": "8.7.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13903999527",
-    "UserName": "achevall",
-    "Score": "2",
-    "Date": "2026-03-30T09:38:47-07:00",
-    "Title": "Can’t login after phone restore",
-    "Content": "Login is broken after a phone restore, even reinstalling the app does not help.",
-    "AppVersion": "1.29.0"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -5422,30 +5074,6 @@
     "Title": "Ce jour",
     "Content": "Très bon accueil et informations fournis simples et factuelles . Merci",
     "AppVersion": "11.28.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13886979983",
-    "UserName": "Maronitischer",
-    "Score": "2",
-    "Date": "2026-03-25T15:52:56-07:00",
-    "Title": "Kann’s nicht installieren",
-    "Content": "Kann die neue App von MySalt App aufm IPhone 12 Promax nicht installieren.  Hängt in einer Schlaufe und aktualisieren bewirkt nichts.",
-    "AppVersion": "1.27.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13886526212",
-    "UserName": "baerlein_1291",
-    "Score": "1",
-    "Date": "2026-03-25T12:51:05-07:00",
-    "Title": "Kein Salt Abo abschliessen",
-    "Content": "Schlechter Kundendienst. Die App ist miserabel. Kann nicht einmal gestartet werden. Die Kündigung per Telefon wurde gar nicht zur Kenntnis genommen.",
-    "AppVersion": "1.27.0"
   },
   {
     "AppName": "mysunrise",
@@ -5532,18 +5160,6 @@
     "AppVersion": "3.2609.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13864280893",
-    "UserName": "Ekrem Kahraman",
-    "Score": "1",
-    "Date": "2026-03-19T05:06:19-07:00",
-    "Title": "App Anmeldung „ Fehleranzeige“",
-    "Content": "Mann kann sich seit dem Update nicht mehr anmelden. Ständige Fehleranzeige das etwas Schiefgelaufen ist. App deinstalliert, neu installiert und trotzdem funktioniert nichts. Zudem brauch ich den Login weil ich ständig diese 10GB Data Pack für meine „Surf Unlimited“ Hotspot Abo erneuern muss was auch eine Katastrophe ist. Ich bin garnicht zufrieden",
-    "AppVersion": "1.27.0"
-  },
-  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -5566,18 +5182,6 @@
     "Title": "Instabil bei CL",
     "Content": "Leider nicht Konstant",
     "AppVersion": "8.7.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13861178361",
-    "UserName": "ViePet",
-    "Score": "4",
-    "Date": "2026-03-18T07:00:12-07:00",
-    "Title": "Katastrophe",
-    "Content": "Seit den letzten Updates läuft das Login nicht mehr.\nDie App ist für die Füchse, sie ist so nicht zu verwenden.\nZB Login mit Face ID läuft nicht, dito mit Fingerring\nGebannt Touchscreen\n\nDa sieht man wohin KI führen kann\n\nSalt ist sonst absolut empfehlenswert \n\nMit freundlichen Grüßen\n\nPa",
-    "AppVersion": "1.27.0"
   },
   {
     "AppName": "blue tv",
@@ -5760,18 +5364,6 @@
     "AppVersion": "9.0.3"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13820153251",
-    "UserName": "Ezzeddine Mahmoud",
-    "Score": "5",
-    "Date": "2026-03-06T08:37:15-07:00",
-    "Title": "rapide",
-    "Content": "très facile",
-    "AppVersion": "1.26.0"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -5794,30 +5386,6 @@
     "Title": "Film",
     "Content": "Mi piace. Sarebbe interessante vedere nei titoli del film la nazionalità e avere alcuni cenni storici dei principali attori",
     "AppVersion": "5.25.13707"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13811695367",
-    "UserName": "Moka314",
-    "Score": "1",
-    "Date": "2026-03-03T20:37:39-07:00",
-    "Title": "Ux is terrible, some functionality doesn’t even work at all",
-    "Content": "I am trying to see my usage, impossible to find it, I search for th details of my bills, I get sent to a blank page, and the ux as a whole is just so week!\n\nI can’t believe a big brand like salt has such a poor app, it looks really unprofessional",
-    "AppVersion": "1.26.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13809997002",
-    "UserName": "Gewea",
-    "Score": "1",
-    "Date": "2026-03-03T09:04:07-07:00",
-    "Title": "Müllapp",
-    "Content": "Ich verwende diese App seit Jahren und offenkundig hat das Login in maximal 2 von 10 Fällen geklappt.\nHeute wurde mein Anschluss gesperrt, nachdem ich über einen Monat täglich versucht habe, meine Rechnung in dieser App einzusehen und zu bezahlen.\n\nIch hoffe, wer auch immer am Erstellen/Unterhalt dieser App beteiligt war/ist, bekommt baldmöglichst einen Platz in einer geschützten Werkstatt, denn privatwirtschaftlich geht eine so unterirdische Arbeit nur so lange durch, wie die Alternativen zu Salt Wucherpreise verlangen.",
-    "AppVersion": "1.26.0"
   },
   {
     "AppName": "yallo tv",
@@ -6024,18 +5592,6 @@
     "AppVersion": "9.0.2"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13759996309",
-    "UserName": "Xscriber",
-    "Score": "1",
-    "Date": "2026-02-17T11:13:42-07:00",
-    "Title": "Bad Service / Horrible Internet",
-    "Content": "We ordered 5G internet for our home and it has been a horror show. Only half the sites work. The connection is unstable. And that support is appalling. I logged in to cancel everything when the contract runs out.",
-    "AppVersion": "1.26.0"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -6130,18 +5686,6 @@
     "Title": "Performance",
     "Content": "Es wäre schön, ich könnte mal einen Beitrag ohne ständigem rausfliegen schauen. Ständig „Hoppla, da ist was schiefgelaufen“, oder die App hängt sich auf…",
     "AppVersion": "8.6.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13738891731",
-    "UserName": "colcazzu",
-    "Score": "1",
-    "Date": "2026-02-11T13:05:49-07:00",
-    "Title": "Leider ganz schlecht",
-    "Content": "Die App ist einfach so langsam",
-    "AppVersion": "1.26.0"
   },
   {
     "AppName": "sunrise tv",
@@ -6274,18 +5818,6 @@
     "Title": "iPad",
     "Content": "Die App, dass sie entwickelt haben, steht quer und ist nicht für iPad ich stelle mein iPad Quer her.",
     "AppVersion": "7.6.37"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13716018707",
-    "UserName": "Crescendos",
-    "Score": "5",
-    "Date": "2026-02-05T07:38:13-07:00",
-    "Title": "Geht im Moment nicht",
-    "Content": "Super App, kann sie allerdings im Moment nicht öffnen.",
-    "AppVersion": "1.25.2"
   },
   {
     "AppName": "mysunrise",
@@ -6504,18 +6036,6 @@
     "AppVersion": "9.0.2"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13678385856",
-    "UserName": "Blade out",
-    "Score": "1",
-    "Date": "2026-01-26T08:55:30-07:00",
-    "Title": "Funktioniert nicht immer einwandfrei",
-    "Content": "Konnte länger meine Rechnungen nich bezahlen",
-    "AppVersion": "1.25.1"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -6526,18 +6046,6 @@
     "Title": "Gut, aber man braucht eine starke Internetverbindung",
     "Content": "zum Teil sehr mühsam, da man anscheinend eine sehr gute Verbindung zum Internet braucht, damit mam die Sendungen ohne Stocken schauen kann. Vor allem im Vergleich zu anderen Apps, die genau die gleiche Verbindung haben.",
     "AppVersion": "5.23.13110"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13674959173",
-    "UserName": "Rojsroj",
-    "Score": "1",
-    "Date": "2026-01-25T10:16:33-07:00",
-    "Title": "Nicht ok",
-    "Content": "Nicht akzeptabel. Einen Franken pro Monat extra für eine Schnellzahlung zu verlangen ist nicht kundenfreundlich. Seit dem letzten Update funktioniert die App zudem kaum noch. Eine Anmeldung oder das korrekte Öffnen der App ist nicht möglich. Bitte dringend beheben.",
-    "AppVersion": "1.25.1"
   },
   {
     "AppName": "salt tv",
@@ -6672,18 +6180,6 @@
     "AppVersion": "11.26.8"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13644350563",
-    "UserName": "roadrunner698",
-    "Score": "1",
-    "Date": "2026-01-17T08:22:23-07:00",
-    "Title": "Funktioniert nicht mehr!",
-    "Content": "Seit dem letzten Update auf 1.24 vor 4 Tage funktioniert den App nicht mehr… Es geht nach 1-2 Sekunden wieder auf dem ‘Desktop’",
-    "AppVersion": "1.24.0"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -6694,18 +6190,6 @@
     "Title": "funktioniert nicht mehr richtig",
     "Content": "seit dem software update des ipads auf 26.2 funktioniert die Sunrise TV App nicht mehr richtig. Das nervt.",
     "AppVersion": "5.23.13110"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13639466981",
-    "UserName": "Beatrix vS",
-    "Score": "1",
-    "Date": "2026-01-16T03:16:00-07:00",
-    "Title": "App stürzt plötzlich ab",
-    "Content": "Lässt sich nicht mehr öffnen am IPad Pro, nur am IPhone funktioniert sie. Warum von einem Tag auf den anderen ist auch nach Neuinstallation nicht zu eruieren.\nAbgesehen davon ist die App sehr einfach mit wenig Funktionen im Vergleich zu Swisscom.",
-    "AppVersion": "1.24.0"
   },
   {
     "AppName": "mysunrise",
@@ -6754,18 +6238,6 @@
     "Title": "Ok mit Luft nach oben",
     "Content": "Nutze die App aktuell nur im Schlafzimmer auf der Apple TV Box. Im Wohnzimmer nutze ich die Sunrise TV Box, denn leider übermittelt die App nur Stereo Sound. Und das ist sehr schade. Zudem sieht das ganze App Design altbackener aus, als das Design auf der Sunrise TV Box. Ich würde mir wünschen, dass die App im gleich modernen Design daherkommt und auch 5.1 Dolby Digital bietet.",
     "AppVersion": "5.23.13110"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13624737844",
-    "UserName": "mafru",
-    "Score": "5",
-    "Date": "2026-01-12T04:18:10-07:00",
-    "Title": "Top",
-    "Content": "Top",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "blue tv",
@@ -6996,18 +6468,6 @@
     "AppVersion": "2.0.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13568147147",
-    "UserName": "Samara Hollistic",
-    "Score": "1",
-    "Date": "2025-12-29T01:32:45-07:00",
-    "Title": "UX & Design fehlt",
-    "Content": "ich bin grundsätzlich mit Salt zufrieden. Die Entwickler scheinen aber von UX und Design nie etwas gehört zu haben. Mir ist z.b völlig unklar welche Rechnungen ich bezahlen muss, für welchen Monat und für welches Abo. Übersicht geht anders. Und dann noch dieses dilettantische Design mit  Werbeblocks dazwischen - schlechter gehts nicht.",
-    "AppVersion": "1.0.93"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -7030,30 +6490,6 @@
     "Title": "Ist hat Sunrise",
     "Content": "An der App kann ich genau wie am Service von Sunrise nichts Tolles finden. Jeder Knopf scheint eine neue Gebühr freizuschalten. Die Gebühr für Sofortzahlung beispielsweise. Weil sie dann das Geld sofort haben, zahlt man pro Abo und Monat CHF 1.-! Fürs Internet einmal und fürs Handy noch einmal. Als ob es eine Strafe für Sunrise wäre, wenn man ihnen das Geld rasch schickt.\nDie Schneeflocken für Weihnachten waren immerhin kostenlos.",
     "AppVersion": "7.6.36"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13564180801",
-    "UserName": "Dgajav",
-    "Score": "1",
-    "Date": "2025-12-28T01:41:56-07:00",
-    "Title": "Grauenhaft & Nutzlos",
-    "Content": "Kaum Funktionsumfang, funktioniert meistens gar nicht und der Zweck der App (abgesehen von Zahlungen erledigen - was aber einfacher online geht) ist mir noch immer schleierhaft…",
-    "AppVersion": "1.0.93"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13560986596",
-    "UserName": "lakiluzern",
-    "Score": "2",
-    "Date": "2025-12-27T06:12:32-07:00",
-    "Title": "Offline",
-    "Content": "Ich habe die Salt App heute runterladen es kommt dann die Einblendung du bist offline was nicht stimmt",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "sunrise tv",
@@ -7188,18 +6624,6 @@
     "AppVersion": "2.6.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13519078111",
-    "UserName": "wenn ich Kulturschock kk",
-    "Score": "1",
-    "Date": "2025-12-15T22:11:21-07:00",
-    "Title": "Useless",
-    "Content": "Funktioniert nicht",
-    "AppVersion": "1.0.93"
-  },
-  {
     "AppName": "salt tv",
     "Provider": "salt",
     "AppID": "1258680285",
@@ -7222,18 +6646,6 @@
     "Title": "Improved performance",
     "Content": "Thanks for the improvement! I love that my recordings are very well sorted now!",
     "AppVersion": "2.0.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13515935671",
-    "UserName": "Dominik4321",
-    "Score": "1",
-    "Date": "2025-12-15T02:25:43-07:00",
-    "Title": "Schlechtester Anbieter der Schweiz",
-    "Content": "Leider kann ich Salt nicht weiterempfehlen. Das Salt Home ist in meinem Wohngebiet leider nicht brauchbar. Der Kundenservice war dabei leider auch alles andere als hilfreich. Neben einem schwer erreichbaren Kundenservice ist dieser leider auch nicht hilfreich und unfreundlich. Zudem ist das Konfigurationstool leider alles andere als hilfreich. Neben dem Hintergrund, dass sämtliche Funktionen eine Fehlermeldung auslösen, kommt die Fehlermeldung noch mit Schreibfehler daher. Und dies ist leider kein Einzelfall. Nachdem ich nun bei Salt künden wollte, da das Internet in meinem Wohngebiet leider wirklich nicht brauchbar ist, wurde mir mitgeteilt, dass ich über CHF 700 zahlen muss, um mich frühzeitig aus dem Vertrag auszukaufen. Was ich mit Salt erlebt habe, kann man kaum in Worte fassen. Ich kann jedem nur davon abraten einen Vertrag mit Salt abzuschliessen.",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "sunrise tv",
@@ -7596,18 +7008,6 @@
     "AppVersion": "7.6.35"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13447142058",
-    "UserName": "Cybertox",
-    "Score": "1",
-    "Date": "2025-11-27T07:05:42-07:00",
-    "Title": "Regret switching to Salt",
-    "Content": "Everything sucks including self service customer support",
-    "AppVersion": "1.0.93"
-  },
-  {
     "AppName": "mywingo",
     "Provider": "wingo",
     "AppID": "1673683621",
@@ -7738,18 +7138,6 @@
     "Title": "Kaum Möglichkeiten",
     "Content": "Die App hat sich zwar in den letzten Jahren verbessert, ist aber immer noch nicht auf dem Niveau vergleichbarer Angebote.",
     "AppVersion": "7.6.35"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13408562972",
-    "UserName": "malette65",
-    "Score": "5",
-    "Date": "2025-11-17T03:14:58-07:00",
-    "Title": "Sondage",
-    "Content": "Pratique",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "mywingo",
@@ -7954,18 +7342,6 @@
     "Title": "No memory",
     "Content": "What kind of an app does not remember any username? Password is ok but once a month I gotta pay my bill and have to search my username. Every single time. \n\nThat is no safety but bad configuration.",
     "AppVersion": "11.25.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13361480437",
-    "UserName": "Shinwari Rehmat",
-    "Score": "5",
-    "Date": "2025-11-05T15:38:24-07:00",
-    "Title": "Dear salt team",
-    "Content": "The best ever and very respectful workers in his shop in Luzern Bahnhof",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "myswisscom",
@@ -8568,18 +7944,6 @@
     "AppVersion": "7.6.33"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13239264564",
-    "UserName": "Mcdsg66",
-    "Score": "5",
-    "Date": "2025-10-08T03:12:31-07:00",
-    "Title": "Top",
-    "Content": "Facile d’utilisation et pratique",
-    "AppVersion": "1.0.93"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -8614,18 +7978,6 @@
     "Title": "Riesig, träge und voller Fehler",
     "Content": "Müsste nur einen Vertrag unterzeichnen und übe bereits über eine Stunde mit dem Dreck. Wem ich das wohl verrechnen kann?",
     "AppVersion": "11.24.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13231550140",
-    "UserName": "cg-guners",
-    "Score": "1",
-    "Date": "2025-10-06T07:13:19-07:00",
-    "Title": "Wtf?",
-    "Content": "Einfach unglaublich jede zweite Seite funktioniert nicht oder es kommt ✨Unbekannter Fehler versuche es später erneut✨ (später funktioniert es auch nie). Bei einer so grossen Firma erwarte ich einfach besseres. Es kann nicht sein, fühlt sich an als hätte die app ein kind gebastelt!",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "blue tv",
@@ -8758,18 +8110,6 @@
     "Title": "Startseite der App ist nicht Aktuell",
     "Content": "Die Angaben auf der Startseite stimmen nicht . Inkonsistent mit reellen Daten.\nAuch Bestellstatus von Produkten ist nicht aktuell.",
     "AppVersion": "7.6.32"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13199445257",
-    "UserName": "Mael_lisse",
-    "Score": "1",
-    "Date": "2025-09-29T01:26:13-07:00",
-    "Title": "Scandaleux",
-    "Content": "Je suis bloqué avec un abonnement de 2 ans car j’ai du changer mon ancien abonnement où ils ont augmenté le tarif. J’ai hâte de partir de chez eux mais je ne peux pas maintenant vu que les centaines de francs de résiliation font vraiment mal à mon porte monnaie d’étudiante. En plus ils ont trouvé un moyen de grater encore plus de sous en taxant le payement en ligne donc sur cette application. Ne l’installer pas pour payer. En plus en magasin les employés ne servent plus à rien et faut appeler leur service téléphonique pour changer les choses dans notre abonnement. On voit la une entreprise aveuglée par l’argent, j’en ai marre de leur donner de l’argent mais je suis obligée vu que j’ai souscrit à leur contrat.",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "blue tv",
@@ -8974,18 +8314,6 @@
     "Title": "schwarzes Bild",
     "Content": "Sehr nervig: ständig schwarzer Bildschirm bei Play – Ton läuft, aber kein Bild. \nZudem keine Möglichkeit, direkt „von Anfang an“ zu starten. Man drückt Play, landet jedoch immer im Live-Bild und muss erst zurückspulen. Für Serien schon nervig, für Fussballspiele oder Ähnlich aber völlig unbrauchbar.",
     "AppVersion": "4.2.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13148675302",
-    "UserName": "unhappyclient8",
-    "Score": "1",
-    "Date": "2025-09-17T07:06:01-07:00",
-    "Title": "Issue when there is a credit card renewal",
-    "Content": "If you use a credit card to automatically pay the bills, when that is expires, there are no warning and it’s impossible to register the new one. One should first remove the old one, but this is blocked.\nEdit:\nI managed to do that in the Mobile account, but can’t do the same in the Home account: when I select to edit monthly bill I can choose only the invoice delivery method and not also the payment method as in the Mobile account.",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "blue tv",
@@ -9372,18 +8700,6 @@
     "AppVersion": "7.63.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13097509625",
-    "UserName": "Keerthigha",
-    "Score": "1",
-    "Date": "2025-09-04T04:58:55-07:00",
-    "Title": "Worst",
-    "Content": "I’ve had a terrible experience with this mobile network. The service is unreliable, On top of that, the customer service is extremely poor — long wait times, unhelpful responses, and no real solutions offered. Instead of supporting customers, they make the process even more stressful. Honestly, this has been one of the worst network providers I’ve dealt with, and I would not recommend it to anyone.",
-    "AppVersion": "1.0.93"
-  },
-  {
     "AppName": "mywingo",
     "Provider": "wingo",
     "AppID": "1673683621",
@@ -9636,18 +8952,6 @@
     "AppVersion": "4.0.7"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13046837008",
-    "UserName": "AlessiaLu",
-    "Score": "1",
-    "Date": "2025-08-22T04:57:56-07:00",
-    "Title": "Ne fonctionne toujours pas après un an",
-    "Content": "L’app ne fonctionne toujours pas sur mon iPhone 15, malgré j’ai déjà signalé le problème.\nUn message affiché disant que je suis hors ligne. Toutes les autres applis fonctionnent sans soucis.",
-    "AppVersion": "1.0.93"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -9706,18 +9010,6 @@
     "Title": "Used to work",
     "Content": "I don’t know what they changed. Payed my internet & phone bills on this app for years. The last 3-4months it’s not letting me log in anymore. “Email doesn’t exist” - but they keep sending the invoice to that mail. \nFunnily enough, these idiots use an AI bot for customer support which is utterly useless. \nGuess i’ll stop paying my bills until they get a useful customer support.",
     "AppVersion": "11.23.4"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "13038019885",
-    "UserName": "pazmm",
-    "Score": "1",
-    "Date": "2025-08-19T22:24:45-07:00",
-    "Title": "Pas cool",
-    "Content": "C’est déjà super qu’il y ait un app mais elle n’est pas assez user friendly et les frais pour les paiements par TWINT ou carte devenus payant ce n’est pas juste.",
-    "AppVersion": "1.0.93"
   },
   {
     "AppName": "mysunrise",
@@ -10296,18 +9588,6 @@
     "AppVersion": "11.23.3"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12914682196",
-    "UserName": "kakao aba",
-    "Score": "2",
-    "Date": "2025-07-20T07:18:36-07:00",
-    "Title": "Whats is the purpose of this app?",
-    "Content": "Keeps asking for login credentials despite activated face unlock. And what is the point of having an app if I need to scan the QR code to pay the bill? In-app payment was good but with the introduction of fees for credit cards or apple wallet the app kinda became useless since I need to log in over a browser anyway. That is a general issue with Salt imho, i do not blame the devs for that: A little increase here, a new fee there... dancing through the cost minefield - its gonna blow up in your face if you are not careful.",
-    "AppVersion": "1.0.91"
-  },
-  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -10332,18 +9612,6 @@
     "AppVersion": "8.4.3"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12906868231",
-    "UserName": "schorsch_g",
-    "Score": "3",
-    "Date": "2025-07-18T07:27:07-07:00",
-    "Title": "Schorsch_g",
-    "Content": "Mit jedem Update wird es schlimmer. Mittlerweile bleibe ich auf dem Anmeldeschirm hängen. Bisher befand ich mich beim Anmelden in einer Endlosschlaufe. Num geht nix mehr. Schade.",
-    "AppVersion": "1.0.91"
-  },
-  {
     "AppName": "mywingo",
     "Provider": "wingo",
     "AppID": "1673683621",
@@ -10366,18 +9634,6 @@
     "Title": "Bug résolu. Merci",
     "Content": "Bug resolu. Merci. Merci.",
     "AppVersion": "8.4.3"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12901443400",
-    "UserName": "Flying-nerd",
-    "Score": "1",
-    "Date": "2025-07-16T23:37:48-07:00",
-    "Title": "Application modeste",
-    "Content": "L’application plante constamment, elle est aussi très lente à se connecter et demande à se réauthentifier et à réactiver Face ID tous les un ou deux jours. En plus de ça, ses fonctionnalités sont très limitées.",
-    "AppVersion": "1.0.91"
   },
   {
     "AppName": "salt tv",
@@ -10464,18 +9720,6 @@
     "AppVersion": "11.23.3"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12870791255",
-    "UserName": "Thmdo",
-    "Score": "1",
-    "Date": "2025-07-09T04:16:19-07:00",
-    "Title": "Keine gute App",
-    "Content": "Ich werde ständig neu dazu aufgefordert mich manuell einzuloggen da Face ID und andere Dinge werden nicht gespeichert. Eher unübersichtliches UX, häufige 'Hoppla, da hat etwas nicht geklappt' Meldungen, keine guten Funktionalitäten im Allgemeinen.",
-    "AppVersion": "1.0.8"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -10510,18 +9754,6 @@
     "Title": "Message erreur - nouvelle mise jour",
     "Content": "L’application ne fonctionne plus. Impossible de se connecter. Un message annonçant une nouvelle mise à jour apparaît en boucle bien que celle ci soit installée",
     "AppVersion": "11.19.3"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12858794141",
-    "UserName": "Adi*987",
-    "Score": "5",
-    "Date": "2025-07-06T03:38:00-07:00",
-    "Title": "Sehr einfache APP",
-    "Content": "Einfach aufgebaut. Funktioniert Tadellos.",
-    "AppVersion": "1.0.8"
   },
   {
     "AppName": "mysunrise",
@@ -10570,18 +9802,6 @@
     "Title": "Schlechter als schlecht",
     "Content": "2. Internetbox nach 10 Tagen rote Lampe kein Internet kein TV keine wirkliche Hilfe von Wingo. 15Jahre Swisscom selbe Box nie gross Probleme nun haben wir den Salat bin mehr alt enttäuscht auch über den mangelnden Service",
     "AppVersion": "7.63.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12852908527",
-    "UserName": "🇧🇬 Spiz'ike",
-    "Score": "1",
-    "Date": "2025-07-04T13:56:09-07:00",
-    "Title": "Einloggen",
-    "Content": "Kein einloggen mehr was soll das\n\nSalt ist nicht mehr gut\nWird immer schlimmer",
-    "AppVersion": "1.0.8"
   },
   {
     "AppName": "coop mobile",
@@ -10848,18 +10068,6 @@
     "AppVersion": "7.63.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12795809976",
-    "UserName": "black falcon eagle",
-    "Score": "5",
-    "Date": "2025-06-20T02:45:34-07:00",
-    "Title": "Die ersten drei Erfahrung im Shop von Salt",
-    "Content": "Die Salt-Dienstleistungen sind sehr geschätzt der Kunde ist König und steht somit im Mittelpunkte",
-    "AppVersion": "1.0.8"
-  },
-  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -10870,18 +10078,6 @@
     "Title": "App ne fonctionne plus",
     "Content": "App ne fonctionne plus page blanche 😳😳",
     "AppVersion": "4.0.7"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12784441300",
-    "UserName": "papinote",
-    "Score": "4",
-    "Date": "2025-06-17T03:49:00-07:00",
-    "Title": "Réseau téléphonique",
-    "Content": "Les conversations sont souvent hachées et même la liaison est coupée.\nJ’ai déjà avisé mais rien a changé.",
-    "AppVersion": "1.0.8"
   },
   {
     "AppName": "blue tv",
@@ -10906,18 +10102,6 @@
     "Title": "Login geht nicht",
     "Content": "E-Mail wurde nicht versendet. „Es ist ein Fehler aufgetreten“ oder sogar „Wir haben mehrere Probleme“ (nicht nur eins).\nSchlechte Kundenexperience",
     "AppVersion": "7.6.25"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12772599923",
-    "UserName": "NoNamedUser101",
-    "Score": "5",
-    "Date": "2025-06-14T01:57:28-07:00",
-    "Title": "Bitte updaten",
-    "Content": "Grundsätzlich ist die App top und nützlich aber seit einigen Tagen lässt sie sich bei mir nicht öffnen und lädt in einer Dauerschleife.",
-    "AppVersion": "1.0.8"
   },
   {
     "AppName": "wingo tv",
@@ -10968,18 +10152,6 @@
     "AppVersion": "7.6.25"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12755825436",
-    "UserName": "Fr.a.91",
-    "Score": "1",
-    "Date": "2025-06-09T15:15:11-07:00",
-    "Title": "Sciacalli, ridicoli",
-    "Content": "Pacchetto travel Max da 104.95 chf/mensili. \nTe lo vendono come un pacchetto che ha tutto con Internet illimitato nel mondo. 1 giorni e mezzo che sono negli usa e il pacchetto illimitato e non c’è più. Scopro solo ora che di illimitato ci sono solo 5g 😂 il gps, ricerche su internet e qualche video sui social ti bruciano i 5g in un attimo. Ho dovuto comprare un pacchetto  anche solo per scrivere questa recensione! Complimenti, per la non trasparenza!! Patetici",
-    "AppVersion": "1.0.8"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -11004,18 +10176,6 @@
     "AppVersion": "5.17.11309"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12750451100",
-    "UserName": "Van dr Gundi",
-    "Score": "4",
-    "Date": "2025-06-08T06:45:38-07:00",
-    "Title": "Salt App",
-    "Content": "Die App ist im grossen Ganzen gut gemacht.\nWas man verbessern könnte wäre , die Zahlungsanzeige ist\nbei Home Salt auf Anhieb ersichtlich . Bei Mobil Salt \nmuss zuerst angeklickt werden das der zu bezahlende Betrag ersichtlich wird schade .",
-    "AppVersion": "1.0.8"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -11026,18 +10186,6 @@
     "Title": "Funktioniert nicht gut",
     "Content": "Es gehen die seiten nicht auf",
     "AppVersion": "7.6.25"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12742818080",
-    "UserName": "zulululu76543jkut",
-    "Score": "1",
-    "Date": "2025-06-06T07:37:35-07:00",
-    "Title": "Schlechteste TV und Internetvebindung Schweizweit !!!!",
-    "Content": "Nicht zuvempfehlen , nur Probleme!!!!!",
-    "AppVersion": "1.0.6"
   },
   {
     "AppName": "mysunrise",
@@ -11074,18 +10222,6 @@
     "Title": "funktioniert seit monaten nicht",
     "Content": "Was ist los Yallo?????",
     "AppVersion": "4.0.7"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12735701894",
-    "UserName": "Yan Naing-Oo",
-    "Score": "1",
-    "Date": "2025-06-04T10:19:08-07:00",
-    "Title": "👎",
-    "Content": "Jeden Monat gibt es den einen oder anderen Fehler, weshalb ich meine Rechnungen nicht online bezahlen kann und direkt im Shop bezahlen muss. Und jetzt raten Sie mal, sie verlangen von mir 6 CHF mehr für die Servicegebühr. 👎👎👎👎👎",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "myswisscom",
@@ -11302,18 +10438,6 @@
     "Title": "Immer Probleme",
     "Content": "Langsam habe ich die Schnautze voll. Wir zahlen so viel und das App und die Box funktioniert nicht richtig!!!!",
     "AppVersion": "8.3.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12685952981",
-    "UserName": "Sukisri",
-    "Score": "1",
-    "Date": "2025-05-22T13:15:36-07:00",
-    "Title": "Nicht empfehlenswert!",
-    "Content": "Ich bin total enttäuscht. Egal ob auf Apple Tv, Ipad, Iphone, egal was man schaut es stockt immer. Ich habe auch schon über andere WLAN Verbindungen versucht und trotzdem funktioniert es nicht. Für den Preis lohnt es sich nicht und leider bin ich für 2 Jahre verbunden.",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "mysunrise",
@@ -11760,18 +10884,6 @@
     "AppVersion": "8.3.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12611021098",
-    "UserName": "Markus Fo",
-    "Score": "1",
-    "Date": "2025-05-02T07:49:07-07:00",
-    "Title": "Login daten immer",
-    "Content": "Leider ist seit einigen Update immer wieder beim Login User Daten nötige ist ech mühsam!!und ja ich speichere es auch und es nützt doch nicht !",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -11892,18 +11004,6 @@
     "AppVersion": "11.19.3"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12595703676",
-    "UserName": "AdrianLipp",
-    "Score": "2",
-    "Date": "2025-04-28T06:31:22-07:00",
-    "Title": "3/5",
-    "Content": "Je télécharge pour payer ma facture. Le processus de paiement ne fonctionne pas. Je supprime je fais sur le site. Inutile.",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -11914,18 +11014,6 @@
     "Title": "Connection",
     "Content": "La connection est mauvaise cela va lentement ou pas du tout",
     "AppVersion": "5.17.11309"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12589118905",
-    "UserName": "Snoopy, ja DER Snoopy",
-    "Score": "1",
-    "Date": "2025-04-26T11:04:32-07:00",
-    "Title": "Absolut nicht zu empfehlen",
-    "Content": "Das Passwort muss immer wieder neu gespeichert werden. App lässt sich oft nicht öffnen. Funktionen in der App sehr eingeschränkt. Bezahlmethode ändert sich, ohne dass man gefragt wird. Es erscheinen oft Fehlermeldungen, obwohl der Fehler nicht aufgetreten ist. Die App ist einfach nur schlecht und dies seit Jahren.",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "mywingo",
@@ -11962,18 +11050,6 @@
     "Title": "Login",
     "Content": "Ich muss bei jedem Login mein Passwort ändern und wenn ich das nächste mal mich anmelden möchte, ist mein Passwort falsch. Schlechte App👎",
     "AppVersion": "11.21.3"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12582952132",
-    "UserName": "diridiridumdrum",
-    "Score": "1",
-    "Date": "2025-04-24T21:09:30-07:00",
-    "Title": "Doesn’t function",
-    "Content": "Not user-friendly. Payment button does not respond. Even re-installed the app.",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "myswisscom",
@@ -12096,18 +11172,6 @@
     "AppVersion": "8.2.3"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12558238966",
-    "UserName": "busgi",
-    "Score": "5",
-    "Date": "2025-04-18T08:47:15-07:00",
-    "Title": "Facture",
-    "Content": "Je ne comprends pas comment avoir le détail de ma facture",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -12118,18 +11182,6 @@
     "Title": "Kein Airplay",
     "Content": "Einzige Videoapp weit und breit, die kein Streaming vom Handy auf ein anderes Gerät, zB. auf ein AppleTV zulässt. Ausserdem werde ich trotz teurem BlueSport Abo mit Werbung genötigt.",
     "AppVersion": "8.2.3"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12548992798",
-    "UserName": "Fabi.:",
-    "Score": "1",
-    "Date": "2025-04-16T00:39:10-07:00",
-    "Title": "Achtung, automatischer zahlvorgang funktioniert nicht immer.",
-    "Content": "Mir wurde nun schon 2 mal eine Mahnung von Jeh 30.- verrechnet da die Zahlungen nicht funktionieren, es liegt nicht an meiner Karte… überall anders funktioniert sie problemlos.",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "myswisscom",
@@ -13078,18 +12130,6 @@
     "Title": "Jeder macht was er wil!!",
     "Content": "Sie machen was sie wollen, verträge mit denen ma nicht einverstanden ist versuchen sie zu zwingen einfach eine schweinerei!!!\nWenn si keine Argumente mehr haben stelleb sie das telefon ab!!!",
     "AppVersion": "7.6.22"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12380502870",
-    "UserName": "GGADJO",
-    "Score": "1",
-    "Date": "2025-03-04T03:06:10-07:00",
-    "Title": "Scammers",
-    "Content": "I hate SALT support team this company is just a big scam",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "myswisscom",
@@ -14124,18 +13164,6 @@
     "AppVersion": "6.59.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12213258738",
-    "UserName": "Metal204",
-    "Score": "1",
-    "Date": "2025-01-21T13:51:39-07:00",
-    "Title": "Kündigung nur per Telefon möglich",
-    "Content": "Schlecht, dass eine Kündigung des Abo‘s nicht per Email aus dem Ausland möglich ist!! Jetzt muss ich die teure Nummer wählen. Nie wieder Salt!!!",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -14208,18 +13236,6 @@
     "AppVersion": "1.72.2"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12202563450",
-    "UserName": "🫣 leider nein",
-    "Score": "1",
-    "Date": "2025-01-18T23:32:16-07:00",
-    "Title": "Funktioniert nicht",
-    "Content": "Leider kann die App nicht geöffnet werde. Ich sei nicht mit dem Internet verbunden und/oder solle mir ein Datapaket laden.",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "wingo tv",
     "Provider": "wingo",
     "AppID": "6463395406",
@@ -14244,18 +13260,6 @@
     "AppVersion": "1.72.2"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12194545430",
-    "UserName": "Pseudo5e",
-    "Score": "1",
-    "Date": "2025-01-17T02:03:47-07:00",
-    "Title": "Data DayPass",
-    "Content": "Bien que Salt est un très bon opérateur, vous êtes très malsain à activer automatiquement des modes afin qu’on paie + en fin de mois. Je trouve pas cool de votre part d’active le mode data DayPass automatiquement sans notre accord. J’espère que vous changerez cela.",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "mywingo",
     "Provider": "wingo",
     "AppID": "1673683621",
@@ -14266,18 +13270,6 @@
     "Title": "Tolle ab",
     "Content": "Finde es eine tolle app einfach und unkompliziert. Das einzige was ich würde ändern wäre das alle abos auf einmal ersichtlich sind (auf einer rechnung) so muss man immer hin und her wächseln und hat mehrere „konten“",
     "AppVersion": "6.59.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12188539838",
-    "UserName": "Märchenfee007",
-    "Score": "1",
-    "Date": "2025-01-15T12:15:17-07:00",
-    "Title": "Stürzt ständig ab",
-    "Content": "Es ist immer wieder eine Überraschung, ob sich die App öffnen lässt oder nicht. Immer wieder erscheint der Disclaimer ich solle mir ein Data Pack holen, obwohl ich Internet habe...",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "mysunrise",
@@ -14410,18 +13402,6 @@
     "Title": "App bringt es nicht",
     "Content": "Diese App verbessert gegenüber der Internetabfrage viel weniger Information. Die App ist keine Verbesserung und wird wieder gelöscht!",
     "AppVersion": "6.59.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12178677784",
-    "UserName": "Maki61",
-    "Score": "5",
-    "Date": "2025-01-13T01:12:44-07:00",
-    "Title": "My Salt",
-    "Content": "SUPER",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "blue tv",
@@ -14578,18 +13558,6 @@
     "Title": "Schrott",
     "Content": "Funktioniert im Ausland nicht. Zu teuer, zu Swisscom.  Die können nicht Software",
     "AppVersion": "8.2.1"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12151460168",
-    "UserName": "unzufriedennnnnnnn",
-    "Score": "1",
-    "Date": "2025-01-06T03:40:32-07:00",
-    "Title": "funktioniert nicht",
-    "Content": "immer dasselbe bei salt",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "blue tv",
@@ -14806,18 +13774,6 @@
     "Title": "eigentlich super aber…",
     "Content": "wenn eine apple tv app releast wird, gäbe es 5 sterne",
     "AppVersion": "2.1.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12089387882",
-    "UserName": "Concicol7",
-    "Score": "1",
-    "Date": "2024-12-21T08:47:17-07:00",
-    "Title": "Non funziona",
-    "Content": "Non funziona!!! Non so quante volte l’ho scaricata,cancellata riscaricata ma mi dice sempre offline e di acquisatre un data pack o collegarmi a internet,ma internet c’é 🤔",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "my yallo",
@@ -15216,18 +14172,6 @@
     "AppVersion": "11.18.2"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "12031948015",
-    "UserName": "Eldoby",
-    "Score": "5",
-    "Date": "2024-12-06T04:45:07-07:00",
-    "Title": "Excellent",
-    "Content": "Services excellents",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -15540,18 +14484,6 @@
     "AppVersion": "6.59.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11993158267",
-    "UserName": "Bi.G_69",
-    "Score": "1",
-    "Date": "2024-11-26T00:14:06-07:00",
-    "Title": "Non funziona.",
-    "Content": "Pratica veloce e facile da usare. Sempre se funziona. Già da un mese appena la apro si blocca… Investire un po‘ in serietà?",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -15744,18 +14676,6 @@
     "AppVersion": "6.59.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11963942259",
-    "UserName": "Sophys Beauty Lounge",
-    "Score": "1",
-    "Date": "2024-11-18T04:57:20-07:00",
-    "Title": "Abo Salt",
-    "Content": "Leider muss ich sagen das ich diesen  Anbieter völlig undurchsichtig finde . Was ich eine absolute Zumutung finde, 30.- Verzugszins wenn man mit einer Zahlung mal im Rückzug ist! Vor allem wenn man immer pünktlich bezahlt!!!\nIch werde demnächst denn Anbieter wieder wechseln.",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -15840,18 +14760,6 @@
     "AppVersion": "6.59.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11956794669",
-    "UserName": "michi578",
-    "Score": "1",
-    "Date": "2024-11-16T07:02:57-07:00",
-    "Title": "gar kicht zu frieden",
-    "Content": "Die App geht nicht im W lan kur über  Natel empfang zeigt sie etwas an",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -15862,18 +14770,6 @@
     "Title": "Kompliziert",
     "Content": "Keine Dienstleistung",
     "AppVersion": "7.6.19"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11953315083",
-    "UserName": "MrRavioli6502",
-    "Score": "2",
-    "Date": "2024-11-15T09:04:02-07:00",
-    "Title": "Great if you’re trying to disconnect.",
-    "Content": "Salt is perfect for 90s parties. The network either broken or so slow you’ll think it’s broken. \n\nSo authentic!",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "mysunrise",
@@ -15922,18 +14818,6 @@
     "Title": "Ottima",
     "Content": "Ottima applicazione\nPer ordinare i canali non sarebbe male il sistema seleziona il canale e mettilo nei preferiti \nDa una lista canali si spunta il canale e automaticamente lo mette nei preferiti come applicazione colleghi yallo",
     "AppVersion": "5.13.10110"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11949752119",
-    "UserName": "Haddad 8",
-    "Score": "5",
-    "Date": "2024-11-14T09:58:05-07:00",
-    "Title": "Salt",
-    "Content": "De très grands progrès sur tous les plans, personnel à l écoute , très bon rapport qualité prix",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "myswisscom",
@@ -15994,18 +14878,6 @@
     "Title": "Nom de titulaire de compte",
     "Content": "Mon compte est toujours au nom de mon ex femme!!",
     "AppVersion": "7.6.18"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11941311608",
-    "UserName": "jeudjje",
-    "Score": "1",
-    "Date": "2024-11-12T03:55:40-07:00",
-    "Title": "Pire opérateur de suisse",
-    "Content": "Le réseau cellulaire ne fonctionne pas, des factures d’une hauteur de 450.- sans que personne sache me donner une explication pour ce montant… des prestations plus que lamentables, personne n’est en capacité de me donner des explications que ça soit en magasin ou sur la centrale téléphonique. 0/10 nul, exécrable même.",
-    "AppVersion": "1.0.4"
   },
   {
     "AppName": "blue tv",
@@ -16248,18 +15120,6 @@
     "AppVersion": "11.17.4"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11925758414",
-    "UserName": "Heyeii",
-    "Score": "1",
-    "Date": "2024-11-08T02:06:45-07:00",
-    "Title": "Für nichts der anbieter!!",
-    "Content": "Salt, der grösste dreck den es gibt!!",
-    "AppVersion": "1.0.4"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -16500,18 +15360,6 @@
     "AppVersion": "5.13.10108"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11908880146",
-    "UserName": "Lucà",
-    "Score": "5",
-    "Date": "2024-11-03T12:13:26-07:00",
-    "Title": "Recensione",
-    "Content": "L’applicazione, secondo me, funziona benissimo.",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -16642,18 +15490,6 @@
     "Title": "No chromecast",
     "Content": "Why does blue tv still after the app update not support chromecast? When travelling there is no way around it. All other mayor providors like prime support chromecast\nPlease improve",
     "AppVersion": "8.0.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11891000645",
-    "UserName": "Chris-design",
-    "Score": "5",
-    "Date": "2024-10-30T00:25:17-07:00",
-    "Title": "Facturation",
-    "Content": "Bonjour j’aurais aimé, pouvoir payé, sallt home est mobile depuis l’application! Comment puis-je faire ?",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "blue tv",
@@ -16942,18 +15778,6 @@
     "Title": "Funktioniert nicht mehr richtig",
     "Content": "Seit einigen Tagen ist es ultra mühsam bis unmöglich Aufnahmen anzuschauen. Bei der Replay-Werbung hängt sich die App immer auf! So ist die App völlig nutzlos. \nUnd ja: ich habe die neuste Software-Version der App und auch vom Tablet.",
     "AppVersion": "7.4.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11840664000",
-    "UserName": "giampired",
-    "Score": "5",
-    "Date": "2024-10-16T08:26:08-07:00",
-    "Title": "Finally",
-    "Content": "It took ages but at the end they made a very decent app. Thanks",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "blue tv",
@@ -17316,18 +16140,6 @@
     "AppVersion": "7.4.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11775153465",
-    "UserName": "Kedermann",
-    "Score": "4",
-    "Date": "2024-09-28T12:06:10-07:00",
-    "Title": "App",
-    "Content": "Sehr übersichtlich",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -17386,18 +16198,6 @@
     "Title": "Bildschirm Rotation",
     "Content": "Seit dem neuesten Update ist die App leider unbrauchbar geworden. Bei aufgenommenen oder vergangenen Sendungen kann man diese nicht mehr im Querformat anschauen. Das ist wirklich enttäuschend, da ich oft auf meinem iPhone schaue und das Querformat einfach notwendig ist. Ich hoffe, dass dieses Problem schnell behoben wird, da ich die App ansonsten gerne genutzt habe. Bis dahin kann ich sie leider nicht empfehlen.",
     "AppVersion": "3.2419.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11765887646",
-    "UserName": "roi fou",
-    "Score": "5",
-    "Date": "2024-09-26T01:57:46-07:00",
-    "Title": "Appli Salt",
-    "Content": "Très bon appli facile d’accès et toutes les questions sont vite répondus 😂",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "blue tv",
@@ -17590,18 +16390,6 @@
     "Title": "bitte App-Icon anpassen",
     "Content": "Die App ist grundsätzlich gut aufgebaut und performant. Der TV-Guide ist logisch designed und lässt sich einfach bedienen.\n\nBitte aktualisiert das App- Icon mit einem flachen Design, das jetzige Icon ist nicht mehr zeitgemäss und sieht alt aus.",
     "AppVersion": "5.11.9507"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11734604902",
-    "UserName": "Fred5244",
-    "Score": "5",
-    "Date": "2024-09-17T09:58:35-07:00",
-    "Title": "App works better than the hotline…",
-    "Content": "When I opened my account with Salt, almost 1 year back, they attributed a temporary number which was NEVER used. Since then they keep sending me reminders for the open amount. I already was 3 times on the phone explaining that but obviously…\n\nJust wondering when it will stop 😆😂",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "myswisscom",
@@ -17808,18 +16596,6 @@
     "AppVersion": "4.0.7"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11694083973",
-    "UserName": "JokR1470",
-    "Score": "1",
-    "Date": "2024-09-06T00:35:43-07:00",
-    "Title": "Bug",
-    "Content": "Bonjour, \nLors de l’ouverture de l’application, la page accueil ne fait que de charger et cela depuis plus de 24h. J’ai installé et désinstallé plusieurs fois mais la même chose ce produit… aucune information à l’horizon.",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "salt tv",
     "Provider": "salt",
     "AppID": "1258680285",
@@ -17842,30 +16618,6 @@
     "Title": "NON FUNZIONA!",
     "Content": "Dopo aver sollecitato più e più volte il servizio clienti (molto gentili e professionali), non sono mai riuscite ad accedere al app. Né con e-mail, né con numero cliente, né con numero di telefono! Il codice per l’accesso non arriva, potrei attendere fino al 2050.. 🤨 oggi mi è arrivata la fattura (quella arriva puntuale) via e-mail ma non posso visualizzare cosa sto pagando perché non posso accedere al profilo su My Sunrise. Spero che le cose cambino altrimenti bye bye Sunrise.",
     "AppVersion": "7.6.16"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11687030823",
-    "UserName": "Kira und Rocky",
-    "Score": "1",
-    "Date": "2024-09-04T00:22:35-07:00",
-    "Title": "Betrug Werbung",
-    "Content": "Ich dachte es ist günstiger aber bin sehr enttäuscht, es kommen immer Höhe Rechnungen mit komischen betrug anrufen und ich bin verpflichtet zum bezahlen obwohl ich reklamiert habe .",
-    "AppVersion": "1.0.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11676609337",
-    "UserName": "user741239",
-    "Score": "3",
-    "Date": "2024-09-01T03:20:54-07:00",
-    "Title": "Nicht für iPhone 6!",
-    "Content": "Kann die App leider nicht auf meinem iPhone 6 (max. iOS 12.5) installieren. Bitte kompiliert die App dass sie auch auf einem iPhone 6 verwendet werden kann.",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "blue tv",
@@ -17904,18 +16656,6 @@
     "AppVersion": "11.16.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11668181301",
-    "UserName": "Cognizanttiger",
-    "Score": "1",
-    "Date": "2024-08-29T20:16:05-07:00",
-    "Title": "Dreht sich nur im kreis",
-    "Content": "Die app startet und der grüne kreis dreht endlos. Sonst nichts. Die 4.7 bewertung kann ich mir nicht erklären.",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -17952,30 +16692,6 @@
     "AppVersion": "1.72.0"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11663234467",
-    "UserName": "Alex 77771111",
-    "Score": "4",
-    "Date": "2024-08-28T11:25:15-07:00",
-    "Title": "App à moitié complète",
-    "Content": "Pas d'accès au compte mobile, uniquement internet",
-    "AppVersion": "1.0.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11661147607",
-    "UserName": "wantfreeupgrade",
-    "Score": "1",
-    "Date": "2024-08-27T22:49:20-07:00",
-    "Title": "Verlängerung Kreditkarte",
-    "Content": "Verlängerung abgelaufener Kreditkarte als Zahlungsmittel geht nicht. Problem besteht schon über einen Monat. Unzumutbar.",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -17986,18 +16702,6 @@
     "Title": "Presque parfait",
     "Content": "Application rapide et globalement fiable, avec des fonctionnalités équivalentes aux concurrents. Changement de chaîne éclair et bonne qualité vidéo même en wifi. \n\nCependant une proposition d’amélioration: l’accès à la TV en direct est peu pratique: aller dans le guide TV et changer d’onglet pour arriver sur Live TV n’est vraiment pas pratique, et même très embêtant… pourquoi ne pas inclure un bouton Live TV sur l’écran d’accueil?",
     "AppVersion": "5.11.9507"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11657555190",
-    "UserName": "Reventura",
-    "Score": "5",
-    "Date": "2024-08-27T00:11:54-07:00",
-    "Title": "Bravo",
-    "Content": "Superbe application, simple et conviviale 🤞🤞",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "mysunrise",
@@ -18012,18 +16716,6 @@
     "AppVersion": "7.6.14"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11642513888",
-    "UserName": "Jugoslawische Politiker",
-    "Score": "4",
-    "Date": "2024-08-22T23:58:52-07:00",
-    "Title": "Übersichtlich",
-    "Content": "Ist sehr übersichtlich.\nAdresse kann in der App nicht geändert werden da die einfriert…\nStand 23.8.24",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -18036,18 +16728,6 @@
     "AppVersion": "7.6.12"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11639376391",
-    "UserName": "magicdavid70",
-    "Score": "5",
-    "Date": "2024-08-22T04:48:23-07:00",
-    "Title": "Salt",
-    "Content": "Bonne application qui nous aide à savoir le niveau de notre consommation",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -18058,18 +16738,6 @@
     "Title": "Pas terrible",
     "Content": "Trop de changement et pas forcément en mieux … plein de petits bugs désagréables 🙄",
     "AppVersion": "7.3.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11624989872",
-    "UserName": "Kaniware",
-    "Score": "5",
-    "Date": "2024-08-18T09:43:28-07:00",
-    "Title": "Salt",
-    "Content": "Vielen Dank",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "blue tv",
@@ -18118,18 +16786,6 @@
     "Title": "Unbrauchbar",
     "Content": "Die App funktioniert nur als Online-Shop. \n\nEssenzielle Funktionen wie das Bezahlen von Rechnungen oder das Verwalten des Handy-Abos funktionieren nicht. Nach dem Laden der entsprechenden Seite wird nichts ausser ein weisser Bildschrim angezeigt.\n\nIch verwende ein iPhone 15 Pro mit iOS 17.5.1",
     "AppVersion": "7.6.12"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11600386339",
-    "UserName": "Terrghojccg",
-    "Score": "3",
-    "Date": "2024-08-12T01:20:04-07:00",
-    "Title": "Molto valida e utile",
-    "Content": "il consumo del data DayPass nell’appMysalt non è visibile, perché non rendere visibile pure lui?",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "quickline tv",
@@ -18238,18 +16894,6 @@
     "Title": "Welcome back, welcome back, welcome back, ….",
     "Content": "You close one dialog box (welcome back we missed you) and it reappears, rendering the app unusable.",
     "AppVersion": "3.2413.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11581830721",
-    "UserName": "Roro600",
-    "Score": "5",
-    "Date": "2024-08-07T01:50:09-07:00",
-    "Title": "Roland",
-    "Content": "Personne très sympathique et compétente 👍👍",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "salt tv",
@@ -18564,18 +17208,6 @@
     "AppVersion": "5.11.9507"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11520960124",
-    "UserName": "6Thömu8",
-    "Score": "2",
-    "Date": "2024-07-22T00:59:14-07:00",
-    "Title": "Internet Geschwindigkeit",
-    "Content": "Sie verkaufen einem Handy-Abos flat rate…\nund drosseln nach einer mir unbekannten Datenmenge die Geschwindigkeit !!!\nDas ist doch kein flate rate mehr…",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -18622,18 +17254,6 @@
     "Title": "Ewiges Login nötig",
     "Content": "\"ClientVersion\": 7.3.2\nWenn man jeweils mal eingeloggt ist funktioniert es ja soweit aber eine App bei welcher ich mich bei jeder Benutzung (wohlverstanden auf demselben Gerät) zuerst jedesmal einloggen muss manuell trotz aktivem Schlüsselbund ist einfach inakzeptabel. App wurde bereits gelöscht und wieder installiert hat nix gebracht…",
     "AppVersion": "7.3.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11511214155",
-    "UserName": "enzo.s67",
-    "Score": "5",
-    "Date": "2024-07-19T08:23:27-07:00",
-    "Title": "App Salt",
-    "Content": "Molto Utile e Possibile per me controllare tutto quanto riguarda i miei conti mi piace 👍🏽 Grazie Salt…!!!👌🏿",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "mysunrise",
@@ -18684,18 +17304,6 @@
     "AppVersion": "7.3.2"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11499220233",
-    "UserName": "Ranilife",
-    "Score": "5",
-    "Date": "2024-07-16T04:07:02-07:00",
-    "Title": "Bien",
-    "Content": "Bien mis à part que les paiements TPG par sms n’ont jamais pu être rétablis malgré mes appels avec le service client Salt",
-    "AppVersion": "1.0.2"
-  },
-  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -18730,42 +17338,6 @@
     "Title": "Funktioniert nicht! Kann meine Rechnungen nicht einsehen",
     "Content": "Dieses App funktioniert nicht. Rechnung kann ich nicht einsehen. Nur das online shoppen geht",
     "AppVersion": "7.6.11"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11495628139",
-    "UserName": "Thierry VD90",
-    "Score": "5",
-    "Date": "2024-07-15T05:17:42-07:00",
-    "Title": "Great app!!",
-    "Content": "All needed functions in one place! A must have!",
-    "AppVersion": "1.0.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11495485430",
-    "UserName": "Mani40",
-    "Score": "5",
-    "Date": "2024-07-15T04:27:28-07:00",
-    "Title": "😃",
-    "Content": "Gute App",
-    "AppVersion": "1.0.2"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11495437961",
-    "UserName": "GilbertGva",
-    "Score": "5",
-    "Date": "2024-07-15T04:09:48-07:00",
-    "Title": "Remarque",
-    "Content": "Bonjour, j’aime beaucoup vos offres je suis abonné avec vous et mon ami aussi mais malheureusement depuis notre appartement la réception n’est pas vraiment bonne beaucoup d’amis se plaignent qu’il y a des coupures lors des conversations nous habitons aux 6, rue Joseph Berthet 1232 Confignon. je ne sais pas si pour vous il serait possible d’ajuster l’antenne la plus proche afin que nous ayons une meilleure réception. Merci et cordiales salutations",
-    "AppVersion": "1.0.2"
   },
   {
     "AppName": "mysunrise",
@@ -18934,18 +17506,6 @@
     "Title": "App in panne?",
     "Content": "Da parecchi giorni l’app non funziona !!!",
     "AppVersion": "4.0.7"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11454290318",
-    "UserName": "tobago99",
-    "Score": "1",
-    "Date": "2024-07-03T22:05:10-07:00",
-    "Title": "App zum Vergessen",
-    "Content": "Man wird via die App einfach an die Webseite von Salt weitergereicht",
-    "AppVersion": "1.0.1"
   },
   {
     "AppName": "my yallo",
@@ -19128,18 +17688,6 @@
     "AppVersion": "7.3.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11409256102",
-    "UserName": "Geo on CR-V",
-    "Score": "3",
-    "Date": "2024-06-21T23:45:54-07:00",
-    "Title": "Salt user",
-    "Content": "Strange app. Redirect to web page and you need to enter login and password. Don’t know if it should work like this",
-    "AppVersion": "1.0.1"
-  },
-  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -19224,18 +17772,6 @@
     "AppVersion": "7.3.1"
   },
   {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11395797290",
-    "UserName": "Hansi_1520",
-    "Score": "5",
-    "Date": "2024-06-18T09:28:52-07:00",
-    "Title": "Kein Einloggen im Browser mehr nötig💯",
-    "Content": "Bin per Zufall auf diese App gestossen und muss sagen: Super übersichtliche App, top Zahlungsmethoden. Endlich ist der Login über Browser nicht mehr nötig! \nZwei Verbesserungsvorschläge:\nWieso wurde ich nicht auf diese App aufmerksam gemacht. Ihr müsst diese App unbedingt besser pushen mit Flyer per Post, SMS, TV/ Social Media Ads, usw. (Vielleicht habt ihr das aber bereits gemacht und ich habe es einfach übersehen)\nWieso wird mir der Tipp mit 10.- Rabatt angezeigt, obwohl ich Salt Home bereits habe? Ich würde solche Infos per Selektion anzeigen, damit nur relevante Infos angezeigt werden.",
-    "AppVersion": "1.0.1"
-  },
-  {
     "AppName": "mywingo",
     "Provider": "wingo",
     "AppID": "1673683621",
@@ -19246,18 +17782,6 @@
     "Title": "In allem top!",
     "Content": "Sowohl die Preis-Leistung, die Produkte wie auch der Support (speziell via Whatsapp) ist einfach nir top!!! Weiter so!",
     "AppVersion": "4.52.3"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11395499520",
-    "UserName": "Saigaetmoggy",
-    "Score": "1",
-    "Date": "2024-06-18T08:00:05-07:00",
-    "Title": "Impossible d’accéder",
-    "Content": "Hors ligne ???\nIl faut acheter un data pack !!!\n\nA mettre en ordre avant de proposer à vos clients",
-    "AppVersion": "1.0.1"
   },
   {
     "AppName": "sunrise tv",
@@ -19282,18 +17806,6 @@
     "Title": "Nicht brauchbar",
     "Content": "Im Jahre 2024 schafft es Yallo TV nicht stabil ein Fussball Spiel zu streamen.",
     "AppVersion": "1.70.12"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11385361327",
-    "UserName": "Nilssli123cool",
-    "Score": "5",
-    "Date": "2024-06-15T13:16:42-07:00",
-    "Title": "Mega!",
-    "Content": "Ich finde die App super!\n-Klarer Überblick von den Abos\n-Eifach die Rechnung zu begleichen\n-Überblick wieviel datenvolumen noch vorhanden ist\n-was alles inbegriffen ist (Datenvolumen Ausland)\n\nBin sehr zufrieden… keine Ahnung was die anderen meckern. Sorry aber es handelt sich hier nur um eine Mobile oder Internet Abo App. Reicht also völlig aus was hier geboten wird!",
-    "AppVersion": "1.0.1"
   },
   {
     "AppName": "mysunrise",
@@ -19330,18 +17842,6 @@
     "Title": "Satisfait",
     "Content": "Bon accueil. Patience\nExplication claire\nBien conseillé.",
     "AppVersion": "7.6.11"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11380545850",
-    "UserName": "one_day64",
-    "Score": "2",
-    "Date": "2024-06-14T07:45:08-07:00",
-    "Title": "Anmeldung mit Face und Nutzung im Detail",
-    "Content": "Die automatische Anmeldung mit Face funktioniert nicht. Und die detaillierte Nutzung des Europa Abos wird falsch angezeigt, es erscheint dort die Nutzung meines Travel Abos.",
-    "AppVersion": "1.0.1"
   },
   {
     "AppName": "mysunrise",
@@ -19498,18 +17998,6 @@
     "Title": "Immer PERFEKT",
     "Content": "Suuuuupär 👏🏼👏🏼👏🏼👏🏼👏🏼",
     "AppVersion": "7.2.0"
-  },
-  {
-    "AppName": "salt",
-    "Provider": "salt",
-    "AppID": "969561743",
-    "ReviewID": "11366490481",
-    "UserName": "Superlemon",
-    "Score": "5",
-    "Date": "2024-06-10T13:03:29-07:00",
-    "Title": "Great",
-    "Content": "Working great.\n\nI can pay my invoices, see my subscriptions and add or remove anything. \n\nSo far seems really a nice addition to the website on mobile that wasn’t that usable to be honest.",
-    "AppVersion": "1.0.1"
   },
   {
     "AppName": "blue tv",
@@ -26736,18 +25224,6 @@
     "AppVersion": "1.67.5"
   },
   {
-    "AppName": "mysunrise",
-    "Provider": "sunrise",
-    "AppID": "466738063",
-    "ReviewID": "10481755788",
-    "UserName": "Stardenburdenhardenbard",
-    "Score": "1",
-    "Date": "2023-10-16T08:46:12-07:00",
-    "Title": "Funktioniert nicht - wie alle Sunrise Apps",
-    "Content": "App lädt nicht - da steht „Hello“, danach weisser Screen. Einfach schade wenn ich ins MWeb gehen muss um das Cockpit zu sehen.",
-    "AppVersion": "7.6.3"
-  },
-  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -31785,18 +30261,6 @@
     "Date": "2023-02-20T13:15:38-07:00",
     "Title": "Rückschritt",
     "Content": "Die „neue“ App ist im Vergleich zur Vorgängerversion ein riesen Rückschritt. Es fehlt an Übersichtlichkeit und Bedienfreundlichkeit. Keine Ahnung was sich die Entwickler dabei gedacht haben. Zum Glück gibt es ja noch Alternativen...",
-    "AppVersion": "6.3.5"
-  },
-  {
-    "AppName": "blue tv",
-    "Provider": "swisscom",
-    "AppID": "798597407",
-    "ReviewID": "9637347926",
-    "UserName": "rca@basel",
-    "Score": "1",
-    "Date": "2023-02-20T07:19:54-07:00",
-    "Title": "siehe die Bewertungen der anderen Userinnen und Usern",
-    "Content": "...",
     "AppVersion": "6.3.5"
   },
   {
