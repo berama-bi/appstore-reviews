@@ -1,5 +1,17 @@
 [
   {
+    "AppName": "yallo tv",
+    "Provider": "yallo",
+    "AppID": "1569382476",
+    "ReviewID": "14892869665",
+    "UserName": "r3znor",
+    "Score": "4",
+    "Date": "2026-12-09T13:17:42-07:00",
+    "Title": "Dernière mise à jour est bien, mais…",
+    "Content": "Sur Apple TV tout fonctionne bien avec le click, mais avec le pavé tactile c’est inversé. Le click droit sort le menu droit mais le geste tactile de la droite au centre sort le menu gauche et c’est pareil pour toutes les autres positions… c’est, à mon goût, le seul bémol, d’où 4 et pas 5 étoiles.",
+    "AppVersion": "2.19.0"
+  },
+  {
     "AppName": "sunrise tv",
     "Provider": "sunrise",
     "AppID": "1292688012",
@@ -370,18 +382,6 @@
     "Title": "L’alternative à Swisscom",
     "Content": "Service client mieux que Swisscom",
     "AppVersion": "12.0.0"
-  },
-  {
-    "AppName": "mysunrise",
-    "Provider": "sunrise",
-    "AppID": "466738063",
-    "ReviewID": "14825417979",
-    "UserName": "j.harvey",
-    "Score": "1",
-    "Date": "2026-11-23T09:51:10-07:00",
-    "Title": "Miesester Service ever!",
-    "Content": "Noch nie so einen miserablen Support erlebt. Inkompetenz und Kosten, mehr ist da nicht zu erwarten.",
-    "AppVersion": "7.6.63"
   },
   {
     "AppName": "blue tv",
@@ -26976,6 +26976,18 @@
     "AppVersion": "7.6.3"
   },
   {
+    "AppName": "mysunrise",
+    "Provider": "sunrise",
+    "AppID": "466738063",
+    "ReviewID": "10481317101",
+    "UserName": "tomtutom",
+    "Score": "1",
+    "Date": "2023-10-16T06:33:11-07:00",
+    "Title": "Login funktioniert nicht",
+    "Content": "Seit mehreren Wochen ist Login nicht mehr möglich. Sms Code wird nicht versendet und Mail- Code kann nicht eingegeben werden, da das Feld dafür nicht aktiviert ist. \nDachte mit dem Update wäre das gelöst. Pustekuchen",
+    "AppVersion": "7.6.3"
+  },
+  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -34008,6 +34020,18 @@
     "AppVersion": "11.4.3"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "9206024002",
+    "UserName": "parintele",
+    "Score": "1",
+    "Date": "2022-10-20T23:42:33-07:00",
+    "Title": "Swiss worst company",
+    "Content": "Useless customer service. Hidden fees. Poor signal or no coverage. Worst Swiss mobile and telecommunications company!!!",
+    "AppVersion": "3.2221.0"
+  },
+  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -34054,6 +34078,18 @@
     "Title": "Login?",
     "Content": "Wie bitte? Man muss chatten, um zu einem Login zu kommen? Schräg!",
     "AppVersion": "1.42.4"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "9201018213",
+    "UserName": "Heieiei",
+    "Score": "1",
+    "Date": "2022-10-19T10:09:15-07:00",
+    "Title": "Blockaden, Netzwerkunterbrüche, Dunkelgrauer Bildschirm",
+    "Content": "Die App läuft am TV sehr schlecht. Blockaden, Netzwerkunterbrüche, dunkelgrauer Bildschirm, lange Ladezeiten usw. sind an der Tagesordnung. Man muss Appel TV oft zwei, drei mal ein-ausschalten, damit man TV schauen kann. Guide ist sehr umständlich zu bedienen, wenn man Tagweise vorwärts geht, wird das Programm lange nicht geladen und App häng sich auf.  Strom weg und wieder Einschalten, sonst geht wenig. Salt fiber ist billig und das merkt man.",
+    "AppVersion": "3.2221.0"
   },
   {
     "AppName": "sunrise tv",
@@ -34176,6 +34212,18 @@
     "AppVersion": "3.1.7"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "9171218225",
+    "UserName": "RobiTG",
+    "Score": "1",
+    "Date": "2022-10-10T10:59:05-07:00",
+    "Title": "Ständige Blockade und Abstürze",
+    "Content": "Seit längeren gibt es Probleme auf dem I Pad und I Phone. Die App blockiert oder läd nicht richtig, auch stürzt diese mehrmals ab. Leider hat sich seit dem deinstallieren und installieren nichts geändert. I Pad sowie I Phone. Am liebsten würde ich 0 Sterne geben. Bin sehr entäuscht von der Firma Salt. Warum verbessert ihr nicht die App?????",
+    "AppVersion": "3.2221.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -34234,6 +34282,18 @@
     "Title": "App",
     "Content": "An für sich ist die App mega cool. Aber es hat sehr oft Probleme mit dem öffnen und das laden dauert sehr lange.",
     "AppVersion": "11.3.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "9142726026",
+    "UserName": "Spycrow",
+    "Score": "1",
+    "Date": "2022-10-02T01:02:22-07:00",
+    "Title": "Son des chaînes qui grésillent",
+    "Content": "Depuis votre mise à jour, certaines chaîne ont le son qui grésille sur Apple TV 4K, pourriez-vous faire qqchose s’il vous. Merci.",
+    "AppVersion": "3.2221.0"
   },
   {
     "AppName": "sunrise tv",
@@ -34342,6 +34402,18 @@
     "Title": "Laborieux",
     "Content": "On discerne mal son utilité",
     "AppVersion": "11.3.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "9121037155",
+    "UserName": "erric",
+    "Score": "2",
+    "Date": "2022-09-25T10:07:07-07:00",
+    "Title": "Plus lent à chaque mise à jour",
+    "Content": "L’app pour Apple TV est plus lente a chaque mise à jour. Salt a inventé la régression télévisuelle. Ils ne savent apparemment pas se mettre à la place de l’utilisateur, ils changent les fonctions sans prévenir et rendent l’expérience de plus en plus frustrante. Quelle pauvreté, c’est consternant.",
+    "AppVersion": "3.2221.0"
   },
   {
     "AppName": "sunrise tv",
@@ -34510,6 +34582,18 @@
     "Title": "App is cool, but Cockpit is missing",
     "Content": "The Swisscom App is very smooth and user friendly. The Cockpit with the abo info (the same which you can find on web) is the only feature that is missing to make the app perfect.",
     "AppVersion": "11.3.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "9052868509",
+    "UserName": "Orang_utan",
+    "Score": "1",
+    "Date": "2022-09-04T15:12:26-07:00",
+    "Title": "früher gut",
+    "Content": "absolute katastrophe das man die aufnahmen nicht mehr vorspulen kann. wehe man wischt ausversehen über den bildschirm, dann muss man etwas was man schon knapp 2 stunden geschaut hat nochmal von vorne anschauen. desaster",
+    "AppVersion": "3.2221.0"
   },
   {
     "AppName": "myswisscom",
@@ -34690,6 +34774,18 @@
     "Title": "Sunrise TV App",
     "Content": "Bin UPC Kunde und nutze natürlich die Sunrise TV App. Extrem lange warte Zeit bis sich die App verbindet.Manchmal oder immer wieder schliesst die App plötzlich von selbst beim schauen.\nGelöscht und wieder installiert, doch keine Verbesserung!\nDie UPC TV App war eindeutig viel effizienter!!",
     "AppVersion": "4.41.4622"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8974689405",
+    "UserName": "greckoe_stuttgart",
+    "Score": "1",
+    "Date": "2022-08-13T07:26:13-07:00",
+    "Title": "Funktioniert nicht mehr",
+    "Content": "Komme über mein iPhone und mein iPad trotz richtiger Logindaten nicht rein. Wenn ich drinnen bin, spielen die Sender nicht ab. Eigentlich sehr nutzlos diese App",
+    "AppVersion": "3.2221.0"
   },
   {
     "AppName": "my yallo",
@@ -35796,6 +35892,30 @@
     "AppVersion": "1.27.67"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8587783549",
+    "UserName": "elbe1212",
+    "Score": "2",
+    "Date": "2022-04-20T08:04:31-07:00",
+    "Title": "Freeze damage",
+    "Content": "App is not fluide it freeze on menu switching I think it takes time to load and you cannot change down or up menu if page isn’t finish to load. The menu switching and the page loading should be disconnected. Otherwise streaming works",
+    "AppVersion": "3.2205.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8584712670",
+    "UserName": "Pokerstar999",
+    "Score": "1",
+    "Date": "2022-04-19T10:14:02-07:00",
+    "Title": "Apple TV app stürzt ab",
+    "Content": "Die neuste Version der Apple TV App schliesst sich nach dem öffnen wieder (wie ein Absturz) und  öffnet sich wieder neu. Das heisst, wenn man etwas im replay am schauen ist und die App kurz verlässt und wieder öffnet, muss man die Sendung wieder suchen und neu starten.",
+    "AppVersion": "3.2205.0"
+  },
+  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -35952,6 +36072,18 @@
     "AppVersion": "3.1.7"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8507622560",
+    "UserName": "lianmona",
+    "Score": "2",
+    "Date": "2022-03-29T01:04:15-07:00",
+    "Title": "Abzocke",
+    "Content": "Kaum lief das neue Internet und TV-Abo, bekomme ich nach 2 Wochen die Meldung, dass die Replay-Funktion abgestellt wird, damit wir die Werbungen nicht mehr überspringen können und nur gegen neuen Gebühren zur Verfügung steht. Ich zahle jetzt für ein Abo, mit den gleichen Funktionen wie andere Gratisapps. Also zu viel! Ausserdem ist die App grundsätzlich nicht stabil und blockiert permanent.\nErster Ausflug zu Salt - schon bereut. Nie wieder danke.",
+    "AppVersion": "3.2205.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -36084,6 +36216,30 @@
     "AppVersion": "3.1.7"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8451990237",
+    "UserName": "jonasjones",
+    "Score": "3",
+    "Date": "2022-03-13T10:53:56-07:00",
+    "Title": "OK App, Geschwindikeit NOK",
+    "Content": "Die App läuft auf Apple TV sehr gut. Auf meinem IPad (iOS 15) ist die Performance eine Katastrophe. Es geht extrem langsam, bis die Inhalte geladen sind. Es fühlt sich so an, als ob die Internetleitung keine Daten bringt. Daran liegt‘s aber nicht. Auf dem IPad meiner Frau (iOS 14) ist die Performance ganz ok. Bitte hier nachliefern, sonst ist die App auf iOS 15 unbrauchbar…",
+    "AppVersion": "3.2205.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8447050006",
+    "UserName": "The Mass Debater",
+    "Score": "3",
+    "Date": "2022-03-12T03:37:49-07:00",
+    "Title": "Cannot reset password",
+    "Content": "It worked perfectly until one day it just logged me out. I then tried to reset my Salt.TV password seeing as I can only remember my normal Salt password. I have been trying for days and I just get a message saying to try again later. Disappointed.",
+    "AppVersion": "3.2205.0"
+  },
+  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -36144,6 +36300,18 @@
     "AppVersion": "10.6.0"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8419083834",
+    "UserName": "",
+    "Score": "1",
+    "Date": "2022-03-04T04:33:45-07:00",
+    "Title": "Unbrauchbar",
+    "Content": "Trotz deinstallieren und wieder neu runterladen. Beim öffnen der App lediglich ein schwarzer Bildschirm 🤷🏻‍♀️",
+    "AppVersion": "3.2133.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -36168,6 +36336,18 @@
     "AppVersion": "3.2121.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8381893211",
+    "UserName": "Del-Uks",
+    "Score": "1",
+    "Date": "2022-02-21T13:21:09-07:00",
+    "Title": "Bug… bug… bug…",
+    "Content": "Shuts down every now and then… such a pain !",
+    "AppVersion": "3.2133.0"
+  },
+  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -36178,6 +36358,18 @@
     "Title": "Apple TV",
     "Content": "Ich warte ebenfalls sehnsüchtig nach der Apple TV APP, da müssen meine zwei Streamingboxen noch warten :‘(\nDer Preis ist unschlagbar, leider ab und zu Probleme mit Pausen überspringen oder Rec aufnahmen auf der Leap-S1 aber sonst Top. Bei der iphone App gibt es nichts zu beanstanden. Weiter so.., ich denke mal einige warten auf die Apple TV APP. ☺️",
     "AppVersion": "1.23.52"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8365791056",
+    "UserName": "JJ Roddick",
+    "Score": "5",
+    "Date": "2022-02-17T06:35:43-07:00",
+    "Title": "App ist Top, ein kleines Manko",
+    "Content": "Die App ist wirklich top, man kann alles gut nachschauen, geringe Ladezeiten etc. Ein kleines Manko: Die Suchresultate sind nach Sender und nicht nach Datum geordnet und man kann sie nicht filtern. Wenn man also etwas sucht, kann zuerst eine Sendung welche erst in 2 Wochen erscheint vorkommen, während ein „heutiges“ Resultat viel tiefer unten in der Liste ist. Das wäre eine wichtige Verbesserung, die Suchresultate filtern zu können.",
+    "AppVersion": "3.2133.0"
   },
   {
     "AppName": "yallo tv",
@@ -36360,6 +36552,18 @@
     "AppVersion": "1.22.47"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8215892876",
+    "UserName": "neenaNe",
+    "Score": "2",
+    "Date": "2022-01-07T16:03:27-07:00",
+    "Title": "App funktioniert nicht",
+    "Content": "Die App funktioniert bei mir nicht seit ca. 1 Jahr. War davor optimal",
+    "AppVersion": "3.2133.0"
+  },
+  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -36382,6 +36586,18 @@
     "Title": "Que si 100% privé",
     "Content": "Je reçois un email pour me conseiller d’installer lappli. Ce que je fais, puis je me connecte. \nEt la impossible de l’utiliser pour mon abonnement car une des lignes est professionnelle. \nGrand seigneur l’appli me dirige dans un navigateur sur le site web…\n45 Mo pour un raccourci, on a fait plus léger.",
     "AppVersion": "10.5.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8209693629",
+    "UserName": "aTacama10",
+    "Score": "1",
+    "Date": "2022-01-05T23:10:13-07:00",
+    "Title": "Unterirdisch",
+    "Content": "Die Performance und Bedienerführung der App ist wirklich wirklich sehr schlecht. Und warum sieht man hier bloss einen 2 Jahre alten Kommentar? 👎👎",
+    "AppVersion": "3.2133.0"
   },
   {
     "AppName": "quickline tv",
@@ -36552,6 +36768,18 @@
     "AppVersion": "10.4.8"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8036168329",
+    "UserName": "€37€:!:&",
+    "Score": "1",
+    "Date": "2021-11-18T00:44:10-07:00",
+    "Title": "Peinlich schlechte App",
+    "Content": "In Zeiten von Netflix und co. sollte man mehr erwarten können von einer Streaming App. Vollgepackt mit Werbung und die Bedienung ist wohl mit Absicht so schlecht, damit man die Werbung nicht einfach überspringen kann. Selten sind Filme in original Sprache oder mit Untertitel für Gehörlose und Audiokommentare darf man auch nicht erwarten.",
+    "AppVersion": "3.2133.0"
+  },
+  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -36562,6 +36790,18 @@
     "Title": "Ausbaufähig",
     "Content": "Bild im Vollbildmodus auf dem ipad ist mit dem Update nicht mehr abgeschnitte. Querformat der Navigation ist immer noch nicht verfügbar. Mühsam dass das ipad immer gedreht werden muss, weil das Bild sich auf die falsche Seite dreht. Apple Tv app fehlt noch",
     "AppVersion": "1.19.39"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "8017197443",
+    "UserName": "Ueli_no",
+    "Score": "1",
+    "Date": "2021-11-12T13:48:58-07:00",
+    "Title": "Login dosn‘t work",
+    "Content": "No matter what I try it doesn‘t work",
+    "AppVersion": "3.2133.0"
   },
   {
     "AppName": "yallo tv",
@@ -36598,6 +36838,18 @@
     "Title": "Terrible design",
     "Content": "They must have redesigned the app since I last used it. I spent like 15 minutes to find the option to buy a simple data package for travelling to germany. Jeez, it‘s hidden really deep and totally counterintuitive. Also wasted a lot of time having to log in multiple times to get to that page. What a terrible user experience.",
     "AppVersion": "10.4.8"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7985599827",
+    "UserName": "g-sax",
+    "Score": "3",
+    "Date": "2021-11-03T13:17:17-07:00",
+    "Title": "scrollen: 10sec vorwärts bzw rückwärts fehlt",
+    "Content": "wäre wünschenswert, wenn zusätzliche symbole für zB 10 sekunden vorwärts, bzw rückwärts verfügbar wären, so wie man es bei den meisten video playern kennt (facebook etc), da feines  scrollen über die zeitleiste nicht möglich oder sehr ungenau ist. danke für eine erweiterung im nächsten release 🙏",
+    "AppVersion": "3.2133.0"
   },
   {
     "AppName": "myswisscom",
@@ -36696,6 +36948,18 @@
     "AppVersion": "10.4.6"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7932185037",
+    "UserName": "Saiimeng",
+    "Score": "3",
+    "Date": "2021-10-19T11:47:31-07:00",
+    "Title": "Optimierung",
+    "Content": "Wäre eine Optimierung für das iPad mit Magic Keyboard möglich?\n\nEs wäre schön das Salt App auf dem iPad mit einer Optimierung für den Nutzen mit dem Magic Keyboard zu sehen. So könnte man das App mit dem Keyboard steuern.",
+    "AppVersion": "3.2133.0"
+  },
+  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -36766,6 +37030,18 @@
     "Title": "Totalerneuert",
     "Content": "Gut gelungenes Update.",
     "AppVersion": "3.2120.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7901635027",
+    "UserName": "Sith Tibidor",
+    "Score": "2",
+    "Date": "2021-10-11T00:01:35-07:00",
+    "Title": "iOS App good AppleTV App bad",
+    "Content": "Die iOS Version ist gut. Aber bei der letzten AppleTV App geht der zwei Kanalton nicht mehr. Bitte flickt das, sonst ist die App unbrauchbar. 4 Sterne sobald AppleTV App wieder funktioniert (2 Kanalton)",
+    "AppVersion": "3.2133.0"
   },
   {
     "AppName": "quickline tv",
@@ -36996,6 +37272,42 @@
     "AppVersion": "10.4.3"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7771017273",
+    "UserName": "sarasuz",
+    "Score": "1",
+    "Date": "2021-09-04T10:58:35-07:00",
+    "Title": "Abstürze & Einfrieren",
+    "Content": "In letzter Zeit stürzt die App leider ständig ab oder friert ein. Auch ein Neustart hilft nicht.. So brauche ich gar nicht erst TV zu schauen, sehr frustrierend. App ist daher aktuell nicht wirklich zu gebrauchen (früher hatten wir diese Probleme nicht).",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7719545417",
+    "UserName": "...OhneWorte...",
+    "Score": "1",
+    "Date": "2021-08-21T14:35:20-07:00",
+    "Title": "Extrem schlechte Verbindung",
+    "Content": "App kommt dauernd ins Stocken, muss neugestartet werden oder sogar neu installiert werden, damit sie wieder sauber funktioniert. Genauso schlechte Internetverbindung mit Salt Fiber. Obschon viel günstiger als andere Anbieter, lohnt sich Salt überhaupt nicht. Macht nur Ärger und strapaziert die Nerven. Preisreduktion beim Abo wäre angebracht.",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7703835040",
+    "UserName": "hiradio",
+    "Score": "4",
+    "Date": "2021-08-17T09:22:49-07:00",
+    "Title": "Funktioniert",
+    "Content": "alles Tipp topp",
+    "AppVersion": "3.2117.2"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -37006,6 +37318,18 @@
     "Title": "👍🏼",
     "Content": "Très bien pas cher et c est comme les autres opérateurs rien a dire et application, très simple",
     "AppVersion": "1.0.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7691251699",
+    "UserName": "-simsamsum-",
+    "Score": "1",
+    "Date": "2021-08-14T02:30:11-07:00",
+    "Title": "Ruckelt nur",
+    "Content": "Scharfes, flüssiges Bild für ca. 1 Minute, danach sieht eine Diashow besser aus... übers Web läufts und alle anderen Streaming-Apps funktionieren. Nur die hier nicht, für die ja indirekt bezahlt wird.",
+    "AppVersion": "3.2117.2"
   },
   {
     "AppName": "myswisscom",
@@ -37068,6 +37392,18 @@
     "AppVersion": "10.4.1"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7643173854",
+    "UserName": "Willhelm Schmith",
+    "Score": "1",
+    "Date": "2021-08-01T08:15:16-07:00",
+    "Title": "Salt is bad",
+    "Content": "Piece of sh’t apps and ISP. If you want to enjoy internet or tv, don’t subscribe to Salt.",
+    "AppVersion": "3.2117.2"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37128,6 +37464,18 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7594351454",
+    "UserName": "Raki8787",
+    "Score": "5",
+    "Date": "2021-07-19T06:57:07-07:00",
+    "Title": "Salt tv",
+    "Content": "Läuft einwandfrei bin sehr zufrieden. \nKonnte es sogar als notlösung für einen EM match einsetzen da beim Kollege der mitbewerber Probleme hatte.",
+    "AppVersion": "3.2117.2"
+  },
+  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -37176,6 +37524,54 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7583312095",
+    "UserName": "MoneymakerX",
+    "Score": "5",
+    "Date": "2021-07-16T07:30:35-07:00",
+    "Title": "Merci Salt",
+    "Content": "Super app de bonne qualité , replay enregistrement au top",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7583090904",
+    "UserName": "justinianocesar",
+    "Score": "5",
+    "Date": "2021-07-16T06:25:05-07:00",
+    "Title": "Super app!",
+    "Content": "Produit Salt TV au top qualité !!!",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7583067959",
+    "UserName": "appadeldev",
+    "Score": "5",
+    "Date": "2021-07-16T06:18:06-07:00",
+    "Title": "Salt TV",
+    "Content": "Responsive and Top/Price Performance Ratio & ca be used on all conceivable devices from mobile, tablet, smart TV and Apple TV",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7582985503",
+    "UserName": "hgubfth",
+    "Score": "5",
+    "Date": "2021-07-16T05:53:10-07:00",
+    "Title": "Au top",
+    "Content": "Simple et fiable rien de mieux 👌",
+    "AppVersion": "3.2117.2"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37186,6 +37582,18 @@
     "Title": "Usability-Katastrophe!!!",
     "Content": "Als langjähriger Nutzer der Vorgänger-App war mir besonders die übersichtliche Freeze-Timeline ans Herz gewachsen und hatte bis heute mit einem mini Screen Iphone SE eine menge Spass. Mit der neuen App ist die Timeline nur noch auf 1 Sender beschränkt und somit das Ziel für das Programm-Browsing total verfehlt. Am Zeitrad auf gut Glück zu drehen ist eigentlich völlig dämlich. Bringt bitte die full touch Timeline zurück oder lässt die alte App am leben 🙈pls",
     "AppVersion": "2.10.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7575135758",
+    "UserName": "Augenrolli",
+    "Score": "1",
+    "Date": "2021-07-14T04:07:36-07:00",
+    "Title": "Noch NIE stabil gelaufen",
+    "Content": "Das Salt TV stürzt regelmässig ab, sogar mehrmals täglich muss die Tv Box vom Strom genommen werden, damit die TV box wieder läuft. Auch läuft das wifi nicht stabil. Ebenfalls bekommt man täglich mehrmals keine Verbindung zum Server. \nEine Frechheit, dass man dafür ein Abo zahlen muss….\n\nZum Posten muss man einen Stern vergeben (das ist auch schon frech) ZERO Sterne wären korrekt!",
+    "AppVersion": "3.2117.2"
   },
   {
     "AppName": "quickline tv",
@@ -37200,6 +37608,30 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7568111991",
+    "UserName": "Woovier",
+    "Score": "2",
+    "Date": "2021-07-12T06:56:23-07:00",
+    "Title": "Et à l’étranger ?",
+    "Content": "Superbe app que j’utilise tous les jours. Cependant, pourquoi l’app et bloqué lorsqu’on l’utilise à l’étranger? Faites comme Swisscom, c’est à dire, pourvoir visionner uniquement les rediffusions et enregistrements. Après ça ⭐️⭐️⭐️⭐️⭐️",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7544851878",
+    "UserName": "Peschee58",
+    "Score": "2",
+    "Date": "2021-07-06T02:03:43-07:00",
+    "Title": "Stürzt jeden Tag ab",
+    "Content": "Stürzt jeden Tag ab",
+    "AppVersion": "3.2117.2"
+  },
+  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -37212,6 +37644,18 @@
     "AppVersion": "10.4.0"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7535852693",
+    "UserName": "Ivica I",
+    "Score": "2",
+    "Date": "2021-07-03T13:55:14-07:00",
+    "Title": "Mega träge…",
+    "Content": "Die Apple-tv app ist mega träge und will mittendrin auch nicht mehr. Zum Beispiel: Der Sender läuft zwar im Hintergrund aber der TV Guide lädt das Programm nicht (oder es ist auch einfach falsch resp. anscheinend nicht aktuell…) die Handy-App läuft soweit zuverlässiger… aber die Apple-tv-app ist echt mühsam… hier und da reagiert auch das trackpad auf der fernbedienung nicht… an replay denke ich dann nicht einmal… alles neustarten hilft zwar manchmal etwas aber nicht immer… könnte es auch an der apple-tv box selber liegen? Kann die zuheiss werden oder so?? Die bewertung auf apple-tv funktioniert nämlich auch (nur aktuell?) nicht… danke fürs drum kümmern.",
+    "AppVersion": "3.2117.2"
+  },
+  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -37222,6 +37666,78 @@
     "Title": "Nicht konfigurierbar",
     "Content": "„Was ich möchte: Gast-WLAN aus und einschalten und dafür muss ich scrollen und Unterpunkte öffnen. Jeden Tag, da ich für das Gast-WLAN keine Zeiten hinterlegen kann. Mühsam.“\nCoolio! Der Punkt wurde angepasst! Direktes Einschalten ohne Scrollen. Rauf von 2 auf 4 Sterne.\nJetzt bitte noch einen Zeitplan für das Gast-WLAN…\n\n Warum zeigt die Swisscom mir auf der Startseite Werbung zu Earbuds an? Warum sehe ich Roaming EU, SMS...jeden Tag. Nein, ich reise gerade nicht, ich versende keine sms... das ist mühsam. Eine Info, die man nicht braucht stört. Bitte die Startseite ohne Werbung und konfigurierbar gestalten. Wenn Werbung, dann bitte runter mit den Kosten. Eine App die zu einem Hochpreisprodukt wie der Swisscom gehört sollte keine Werbung einhalten. Entweder zahle ich oder es hat Werbung und kostet nichts.",
     "AppVersion": "10.3.4"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7504694951",
+    "UserName": "Hubervip",
+    "Score": "5",
+    "Date": "2021-06-25T08:09:13-07:00",
+    "Title": "Très pratique",
+    "Content": "Facile d’utilisation",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7504409972",
+    "UserName": "B. Zulku",
+    "Score": "5",
+    "Date": "2021-06-25T06:42:06-07:00",
+    "Title": "Einfach und gut",
+    "Content": "Einfach zu bedienen, übersichtlich und funktioniert reibungslos. Vorallem jetzt während der EM lief es auf Dauerbetrieb ohne zu Ruckeln oder sonstiges. (Y)",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7504189752",
+    "UserName": "bsbajwjwb",
+    "Score": "5",
+    "Date": "2021-06-25T05:32:47-07:00",
+    "Title": "saltsaltsalt",
+    "Content": "meeega easyy\nsuper gefällt mir sehr!",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7500387915",
+    "UserName": "Kismet Ramadani",
+    "Score": "5",
+    "Date": "2021-06-24T04:43:21-07:00",
+    "Title": "Funktioniert sehr gut!",
+    "Content": "Top Preisleistung, Top Optionen und sehr Einfach!",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7499718633",
+    "UserName": "Frankie N.",
+    "Score": "2",
+    "Date": "2021-06-24T00:06:46-07:00",
+    "Title": "Nicht gut, nicht OK",
+    "Content": "Die App ist nicht gut, schade. Das Salt TV Angebot ist super aber die launische App macht das Erlebnis kaputt. \n\nDie App friert oft ein und nichts hilft bis auf ein Reboot der Apple Box. Der Bildschirm bleibt schwarz -> reboot. Ein Menü bleibt leer, nichts wird angezeigt, z.B. Replay, -> reboot. Ärgerlich!\n\nSeit 2 Wochen funktioniert die Senderumschaltung nicht mehr. Sehr mühsam und keine Lösung gefunden.\n\nFunktionsumfang der App ist OK. \n\nHeute würde ich mich für ein anderes TV Angebot entscheiden.",
+    "AppVersion": "3.2117.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7481084047",
+    "UserName": "Guubble",
+    "Score": "1",
+    "Date": "2021-06-18T23:13:17-07:00",
+    "Title": "Nicht brachbar",
+    "Content": "Jedes mal beim Streamen via Airplay ist das Bild auf dem TV 30‘ zurückversetzt. Live TV schauen geht so nicht…",
+    "AppVersion": "3.2117.2"
   },
   {
     "AppName": "my yallo",
@@ -37284,6 +37800,18 @@
     "AppVersion": "1.0.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7409721977",
+    "UserName": "Apple_byte",
+    "Score": "5",
+    "Date": "2021-05-31T06:03:13-07:00",
+    "Title": "Super",
+    "Content": "Funktioniert Super 🤩",
+    "AppVersion": "3.2109.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -37332,6 +37860,30 @@
     "AppVersion": "10.3.0"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7372907147",
+    "UserName": "EmBobSquarePants",
+    "Score": "1",
+    "Date": "2021-05-21T22:52:35-07:00",
+    "Title": "I have to reinstall nearly every day!",
+    "Content": "This app is very frustrating. I find that every time I go to use it on my TV it doesn’t have any information on the menus. It has just disappeared. The only way to correct it is to uninstall and reinstall the app. If you watch something on replay or pause something and then switch away from the app, this is what seems to cause the app to crash. But sometimes it just crashes anyway. Needs some serious improvements.",
+    "AppVersion": "3.2109.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7330741185",
+    "UserName": "sonoflono",
+    "Score": "2",
+    "Date": "2021-05-12T12:21:21-07:00",
+    "Title": "Programminfos?",
+    "Content": "Lückenhafte Programminformationen, vor allem bei englischsprachigen Sendern. Stabilität so la la.",
+    "AppVersion": "3.2109.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -37368,6 +37920,18 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7274201227",
+    "UserName": "ThomasSchmidt126",
+    "Score": "4",
+    "Date": "2021-04-28T09:51:57-07:00",
+    "Title": "Erster Eindruck: gefällt mir!",
+    "Content": "Tut bislang, was es soll. Wirkt aufgeräumt und schnörkellos - gut so. Lediglich eine 15 sek. Vor– bzw. Rückspulfunktion fehlt mir noch.",
+    "AppVersion": "3.2046.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37378,6 +37942,18 @@
     "Title": "Schlechter geht nicht mehr.",
     "Content": "Vor einem Jahr wurde mir vom Support versprochen, dass dieses App überarbeitet wird. Beim Nachfragen hiess es, dass beim Update zu IOS 14 das App überarbeitet wird. Jetzt geben sie Corona die Schuld. Sorry, schlechter geht fast nicht und dann noch diese Ausreden. \n\nNehmt ihr die Bewertungen eurer Kunden wirklich ernst? Seit über einem Jahr hat dieses App eine Bewertung von 1.4. \n\nScheinbar nicht, sonst hättet ihr schon längst was unternommen.",
     "AppVersion": "2.10.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7221500840",
+    "UserName": "family.rick",
+    "Score": "2",
+    "Date": "2021-04-14T07:36:05-07:00",
+    "Title": "Nicht stabil",
+    "Content": "AppleTV-App stürzt regelmässig (alle 1-2 Tage) ab, dann ist keine Bedienung mehr möglich. Die AppleTV-Box muss vom Strom genommen werden und dann wieder eingesteckt werden, dann funktioniert wieder alles.",
+    "AppVersion": "3.2046.0"
   },
   {
     "AppName": "quickline tv",
@@ -37512,6 +38088,18 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7147709913",
+    "UserName": "Elefaentli",
+    "Score": "1",
+    "Date": "2021-03-26T11:28:47-07:00",
+    "Title": "Kein Bild keinen Ton",
+    "Content": "Leider kann ich kein TV schauen. Es gibt kein Bild und keinen Ton.",
+    "AppVersion": "3.2046.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37522,6 +38110,18 @@
     "Title": "Schrott ...",
     "Content": "Verstehe es nicht, dass es nach so langer Zeit immer noch nicht gelungen ist, eine funktionsfähige App zu entwickeln. Sollte eigentlich kein Problem sein. Andere schaffen das ja auch. Das Programm lässt sich die meiste Zeit nicht streamen, mega peinlich und ärgerlich",
     "AppVersion": "2.10.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7099250265",
+    "UserName": "ffairlane77",
+    "Score": "1",
+    "Date": "2021-03-13T11:09:20-07:00",
+    "Title": "absolute frechheit",
+    "Content": "salt tv seit 13. tagen installiert und es lief praktisch noch nie ohne probleme, wenn überhaupt. die app ist nicht zu gebrauchen. wird asap gekündigt, finger weg davon!",
+    "AppVersion": "3.2046.0"
   },
   {
     "AppName": "myswisscom",
@@ -37584,6 +38184,18 @@
     "AppVersion": "1.0.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7054367470",
+    "UserName": "Rusty the Clown",
+    "Score": "1",
+    "Date": "2021-03-01T14:32:20-07:00",
+    "Title": "Mega schlecht",
+    "Content": "Nur schlecht. \nKeine programminfos\nApp läuft mega instabil. Abstürze, automatisches ausloggen, probleme beim einloggen. \nUnübersichtlich\nSupport ist grottenschlecht. \nSucht euch einen anderen tv anbieter. Es gibt genug, die es können. Salt kanns nicht!",
+    "AppVersion": "3.2046.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -37608,6 +38220,18 @@
     "AppVersion": "1.0.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7042142029",
+    "UserName": "cadratin",
+    "Score": "1",
+    "Date": "2021-02-26T12:32:13-07:00",
+    "Title": "Nul",
+    "Content": "Jamais vu une app aussi mauvaise... 👎👎👎👎🤬",
+    "AppVersion": "3.2046.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37630,6 +38254,18 @@
     "Title": "Absturz",
     "Content": "Kann leider nicht aufgestartet werden. Stürzt ständig ab.",
     "AppVersion": "10.1.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "7033379155",
+    "UserName": "Schotte01",
+    "Score": "5",
+    "Date": "2021-02-24T07:33:55-07:00",
+    "Title": "Très bonne app et en progrès constant",
+    "Content": "App fluide et facile à utiliser ! L'expérience s'améliore à chaque version, c'est très agréable !",
+    "AppVersion": "3.2046.0"
   },
   {
     "AppName": "quickline tv",
@@ -37692,6 +38328,30 @@
     "AppVersion": "1.0.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6988992579",
+    "UserName": "ccamel",
+    "Score": "2",
+    "Date": "2021-02-13T04:27:45-07:00",
+    "Title": "vor- und zurückspulen",
+    "Content": "vermisse die funktion 10 oder 15 sek spulen zu können",
+    "AppVersion": "3.2046.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6965844354",
+    "UserName": "chrizskenda",
+    "Score": "1",
+    "Date": "2021-02-07T08:00:47-07:00",
+    "Title": "iPad App ungenügend",
+    "Content": "Leider ist die App für iPad kaum zu gebrauchen. Das UI ist nicht intuitiv gestaltet, um Inhalte zu sehen brauchts unnötig viele Schritte. Auch das Aufnehmen von Serien erweist sich als unbrauchbar. Manchmal werden Episoden nicht aufgezeichnet oder zeitlich verschoben, so dass das gewünschte Format nicht wiedergegeben werden kann. Auch werden z.T. bei Serienaufnahmen sämtliche Wiederholungen mit einbezogen, was sehr frustrierend ist. Bitte fixt auch so kleine Sachen wie der Vor- und Zurückspulen Button und lasst den User entscheiden, wie lange die Spulintervalle sein sollen.",
+    "AppVersion": "3.2046.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -37728,6 +38388,18 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6937422763",
+    "UserName": "ohovivivojoböböb",
+    "Score": "2",
+    "Date": "2021-01-31T11:11:21-07:00",
+    "Title": "Zu viele Bugs",
+    "Content": "Salt müsste dringend mal über die Bücher mit der App. Sie bleibt zu oft hängen, der Guide reagiert nicht mehr, soe öffnet gar nicht richtig (bild bleibt grau) usw.\n\nDa Apple TV nur einen Ruhemodus aber kein reboot kennt, hilft nichts anderes als den Netzstecker zu ziehen.",
+    "AppVersion": "3.2046.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -37752,6 +38424,18 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6876691726",
+    "UserName": "Andreas ZRH",
+    "Score": "4",
+    "Date": "2021-01-16T05:34:19-07:00",
+    "Title": "Salt TV on Google TV (Chromecast mit TV)",
+    "Content": "Hallo, es wäre klasse, wenn diese App nicht im Google Play store nicht nur für Mobile Phones, sondern auch für das neue Google TV/Chromecast mit TV zur Verfügung stände.",
+    "AppVersion": "3.2046.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37762,6 +38446,54 @@
     "Title": "Die alte App war besser",
     "Content": "Seit dem neuen Abo kann ich mich nicht mehr in der alten App einloggen. Dabei war die viel besser. \nMan konnte noch mit AirPlay auf einen Fernseher streamen und allgemein kam sie besser daher. Warum muss beim Öffnen der App eigentlich die Tastatur erscheinen?",
     "AppVersion": "2.10.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6858336406",
+    "UserName": "Berner User",
+    "Score": "3",
+    "Date": "2021-01-11T12:28:47-07:00",
+    "Title": "Gut aber verbesserungswürdig",
+    "Content": "Die App deckt die Geundbedürfnisse zum TV schauen ab, jedoch besteht enormes Verbesserungsptenzial, mit welchem das tägliche TV schauen erheblich komfortabler würde: \n\n- um TV Sender zu sortieren musste ich auf dem Apple TV dies erledigen, weil die Funktion sonst nicht bereitgestellt wird\n- ein Suchverlauf würde helfen, die immer gleichen Sendungen zu finden\n- die Sortierreihenfolge der Suchresultate scheint willkürlich zu sein; oder dann habe ich diese nicht verstanden\n- der Beschrieb zur Sendung ist meist in französisch, obschon meine Geräte auf Deutsch eingestellt sind und ich eine deutsche Beschreibung wünsche\n- wenn ich Replay schaue, dann kann ich ab Beginn der folgenden Sendung nicht Spulen. Ich wünschte mir, dass ich nahtlos weiterspielen kann\n- die Gesten (nach rechts wischen zum Sendung Vorspulen bewirken manchmal, dass ich gefragt werde, ob ich zum Live-TV zurückkehren möchte, dabei will ich doch nur Vorspulen...\n- der TV-Guide ist wochenbasiert. Bei Wochenwechsel möchte ich aber manchmal Sendungen vom Montag und dann vom Sonntag schauen, wobei ich dann „Woche Blättern“ muss - kombiniert, dass (vermutlich) immer die aktuelle Uhrzeit verwendet wird, um den TV-Guide darzustellen. Das ist um 08:00 mühsam, wenn ich eine Vorabend-Sendung schauen möchte. Ich denke, der TV-Guide sollte initial 18:00 oder 20:00 darstellen\n-die Icons zum Vor- und Zurückspulen sagen nicht aus, dass 30 sek. Zurück und 60 Sek vorgespielt wird. Diese Info empfinde ich als wichtig. \n- Das Icon zum Neustarten der Sendung ist m.E. Schlecht platziert, sprich zu nahe am 30 Sek zurück Button. Ich denke, es wäre besser, dies am linken Bildrand zu platzieren oder ein besseres Icon dafür zu verwenden.\n- ich schaue oft auf dem iPad in Querformat noch TV. Die Geste zum Schliesen der App zeigt einmal das „wohin streamen“, einmal den PiP-Player an. Zumindest das Wohin Streamen sollte m.E.anders implementiert sein, so dass ich die App einfacher beenden kann.",
+    "AppVersion": "3.2046.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6831053344",
+    "UserName": "Heisserstein",
+    "Score": "1",
+    "Date": "2021-01-04T11:49:31-07:00",
+    "Title": "Schrott",
+    "Content": "Immer Unterbrüche und häufige Neuinstallation nötig! Wir sind enttäuscht!",
+    "AppVersion": "3.2046.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6829364145",
+    "UserName": "delfisch91",
+    "Score": "1",
+    "Date": "2021-01-04T02:43:51-07:00",
+    "Title": "Apple TV startet dauernd neu",
+    "Content": "Leider funktioniert seit dem Update vom Oktober die App nicht mehr richtig. Andauernd startet der gesammte Apple tv neu wenn wir Salt.Tv schauen. Unbrauchbar!",
+    "AppVersion": "3.2046.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6826505159",
+    "UserName": "takitaaa",
+    "Score": "1",
+    "Date": "2021-01-03T08:07:21-07:00",
+    "Title": "I need help with the App for Apple TV",
+    "Content": "Everything was working fine - except that channels used to be able to skip to next when using the non apple control and now this is no longer possible -  until now when the App disappeared from the TV and although we can access it it with the Apple Remote, after showing the Salt TV logo when initiating, the TV Screen (Sansumg QLed) freezes on a black screen :( HEELLLP We no longer can watch anything (even though it works in my phone, so no problem with the sender or our subscription, am I right?) Thanks!",
+    "AppVersion": "3.2046.0"
   },
   {
     "AppName": "my yallo",
@@ -37786,6 +38518,30 @@
     "Title": "Die totale Katastrophe!",
     "Content": "Grund genug für einen Provider-Wechsel.",
     "AppVersion": "2.10.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6770219579",
+    "UserName": "chouz1107",
+    "Score": "4",
+    "Date": "2020-12-19T04:29:54-07:00",
+    "Title": "Content",
+    "Content": "Je suis très content de salt tv.\nLa seul critique que je puisse faire pour l’instant c’est que quand on enregistre une série elle ne se mets pas dans un dossier unique toute les série se mettent en vrac dans le dossier enregistrement",
+    "AppVersion": "3.2046.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6760428736",
+    "UserName": "D.kunz.zhch",
+    "Score": "1",
+    "Date": "2020-12-16T11:44:04-07:00",
+    "Title": "Speziell für appleTV sehr frustrierend",
+    "Content": "Habe gar nicht Lust all die Bugs hier aufzulisten. Die App ist leider einfach immer wieder mühsam. „Fernsehen“ kann sich das nicht nennen. Gerade auf Apple TV muss man die App fast täglich speziell schliessen und neu starten, weil sie hängt etc.  Definitiv Handlungsbedarf.",
+    "AppVersion": "3.2046.0"
   },
   {
     "AppName": "quickline tv",
@@ -37848,6 +38604,18 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6656255539",
+    "UserName": "33Street",
+    "Score": "1",
+    "Date": "2020-11-17T10:06:57-07:00",
+    "Title": "nach wie vor ein lahmer service",
+    "Content": "das heutige (17.11.2020) Update hatte Zattoo bereits vor 7 Monaten veröffentlicht. \n\nDas vermeintlich verbesserte Broadcast lässt nach wie vor zu wünschen übrig. \nFilmdetails werden mit „keine Informationen verfügbar“ angezeigt. \nWechselt man jedoch zu Zattoo, dann sieht man dort eine Zusammenfassung inkl. einer Liste der Schauspieler.\n\nKommt jetzt aber nicht mit dem Spruch, dass ihr einen anderen Lieferanten der Daten als Zattoo habt. ——> wenn das so ist, dann wechselt doch einfach den Lieferanten. Es scheint der aktuelle taugt nichts. \n\nfreue mich auf Feedback von euch (war bis jetzt zwar noch nie der Fall)",
+    "AppVersion": "3.2046.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37860,6 +38628,18 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6638864850",
+    "UserName": "Red Bull Special Edition 25/26",
+    "Score": "1",
+    "Date": "2020-11-12T18:40:26-07:00",
+    "Title": "nicht schlecht könnte noch besser sein als Konkurrenz",
+    "Content": "kein SurroundSound und keine Serienaufnahme. was mit Bildqualität ist Verbesserungspotential Salt TV /Internet ist sehr neu aber hoffe für Zukunft das auch Radiosender gibt wie auch diverse Musiksender. ich bin sehr gespannt was 2019 so coole lässige neue Features gibt bei Salt Tv / Internet auch Salt Tv App bitte regelmäßig Update und Aktualisieren/ Optimieren auch für IPhone 11 pro Max gerät.\n\nSeit letzte Update wenn man Filme schaut auf IPhone 11 pro Max gerät stürzt immer ab sollte nicht sein??",
+    "AppVersion": "3.2006.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37870,6 +38650,18 @@
     "Title": "Unbrauchbar!",
     "Content": "Keine angenehme Übersicht. Andauernd Abstürze. Unglaublich viel Zeit Verschwendung, bis die Wunschsendung gefunden und dann auch gestartet ist. \n\nSchmeisst das App in den Kehricht.",
     "AppVersion": "2.10.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6609003689",
+    "UserName": "peet_pn",
+    "Score": "3",
+    "Date": "2020-11-04T11:21:20-07:00",
+    "Title": "Oft Fehlerhafte App",
+    "Content": "Die App ist oft fehlerhaft und muss oft gelöscht und neu installiert werden. \nAuch die Support ist schwach. Nach mehr als 40min Chat konnte mir der Berater nicht mal helfen, behauptete dass das AppleTV defekt sei und nur ein komplett Test helfen könnte. Alle Apps funktionierten ausser Salt TV. \nDabei reichte wie üblich for App löschen und neu installieren. Braucht etwas Geduld und natürlich wieder mal zur Hand die Zugangsdaten.",
+    "AppVersion": "3.2006.0"
   },
   {
     "AppName": "my yallo",
@@ -37896,6 +38688,18 @@
     "AppVersion": "2.10.10"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6576494533",
+    "UserName": "leodm1994",
+    "Score": "1",
+    "Date": "2020-10-26T09:37:32-07:00",
+    "Title": "Worst TV provider",
+    "Content": "Continuous problems, assistance useless, terrible service resolution I would recommend to avoid at any cost",
+    "AppVersion": "3.2006.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -37906,6 +38710,18 @@
     "Title": "Katastrophe....",
     "Content": "Das streamen auf Apple TV funktioniert nicht mehr. Gewollt???",
     "AppVersion": "2.10.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6538080592",
+    "UserName": "Ace92Spades",
+    "Score": "2",
+    "Date": "2020-10-15T08:37:09-07:00",
+    "Title": "Coole App, leider gibt es einen mühsamen Bug...",
+    "Content": "... immer mal wieder hängt sich die App auf dem Apple TV auf, sodass keine Sender mehr angezeigt werden oder auch kein live-tv mehr funktioniert. In diesen Fällen muss ich die App löschen und neu installieren (einmal alle zwei Tage)",
+    "AppVersion": "3.2006.0"
   },
   {
     "AppName": "quickline tv",
@@ -37930,6 +38746,18 @@
     "Title": "Schlechte App und mieser Kundendienst",
     "Content": "Die App reagiert sehr langsam und lädt extrem langsam. \nDer Kundendienst ist kostenpflichtig und sehr inkompetent. Man kann und will einem nicht weiter helfen. Die Kundenberater versuchen einen in extrem schlechten deutsch abzuwimmeln.",
     "AppVersion": "1.0.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6518363591",
+    "UserName": "dag safe",
+    "Score": "1",
+    "Date": "2020-10-09T15:31:02-07:00",
+    "Title": "Deserves Zero",
+    "Content": "one star only because there is no zero",
+    "AppVersion": "3.2006.0"
   },
   {
     "AppName": "quickline tv",
@@ -37966,6 +38794,18 @@
     "Title": "Katastrophe App",
     "Content": "Die Software Guru von Quickline sollten einmal „se sortir les pouces du c..“\nDieser App funktioniert überhaupt nichts !",
     "AppVersion": "2.10.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6506496437",
+    "UserName": "Mandrack61",
+    "Score": "3",
+    "Date": "2020-10-06T05:51:31-07:00",
+    "Title": "Télécommande Salt TV",
+    "Content": "Quand puis-je espérer une MAJ de votre appli Salt TV sur Apple TV pour résoudre les problèmes de votre télécommande Salt suite au passage à TvOS 14 ???",
+    "AppVersion": "3.2006.0"
   },
   {
     "AppName": "quickline tv",
@@ -38028,6 +38868,18 @@
     "AppVersion": "1.0.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6464779637",
+    "UserName": "oh ytjnl",
+    "Score": "1",
+    "Date": "2020-09-24T14:06:19-07:00",
+    "Title": "Untertitel funktionierte nicht",
+    "Content": "Haben Parasite gemietet und wollten den Film in Originalsprache schauen. Die Untertitel funktionierten nicht und wir mussten ihn schlussendlich nochmal auf apple tv mieten, da man nirgendwo die Option hat Fehler zu melden oder den Film zurückzugeben. Gebt uns das Geld zurück.",
+    "AppVersion": "3.2006.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -38076,6 +38928,30 @@
     "AppVersion": "2.10.8"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6385183381",
+    "UserName": "lsksbdjddkdllfnf",
+    "Score": "2",
+    "Date": "2020-09-01T14:02:53-07:00",
+    "Title": "Probleme",
+    "Content": "Dinstagabend und ich möchte Fernseh schauen - Aber nicht mit Salt. Aus irgend einem, unerklärlichen Grund hat mich Salt.tv ausgeloggt und  leider habe ich das Passwort nicht mehr gewusst... aber hey heutzutage doch kein Problem, da drückt man auf Passwort vergessen und erhält per Mail ein neues. \n\nDas Mail ist zwar angekommen aber von Passwort zurücksetzen weit und breit nichts in Sicht bzw. nichts was funktioniert. Und sobald die Technik von Salt überfordert ist: „bitte kontaktieren Sie unseren Support“ \n\nUnd meinem geplantem Filmabend kann ich nur noch winken - wuhu.\n\nSorry aber sad moment....",
+    "AppVersion": "3.2006.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6384898983",
+    "UserName": "Leonardo Newton",
+    "Score": "1",
+    "Date": "2020-09-01T11:59:53-07:00",
+    "Title": "Unbrauchbar",
+    "Content": "Mit Vorabversion tvOS 14.0 unbrauchbar geworden!",
+    "AppVersion": "3.2006.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -38086,6 +38962,18 @@
     "Title": "Guter Ansatz, nicht ganz fertig",
     "Content": "Das App loggt sich ständig selber aus, das nervt gewaltig.\nFalls ihr mehr Sicherheit wünscht, baut doch bitte FaceID ein.\nSonst ist die App zweckmässig gestaltet, man findet alles, was man für die Appverwaltung braucjt",
     "AppVersion": "1.0.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6373303276",
+    "UserName": "Chrubs7160",
+    "Score": "1",
+    "Date": "2020-08-29T02:45:03-07:00",
+    "Title": "Stürzt ab, reagiert nicht, unbrauchbar",
+    "Content": "Mit Abstand die schlechteste App auf Apple TV. Mir war gar nicht bewusst, dass es Apps auf Apple TV gibt die Abstürzen können. Salt hat es geschafft!",
+    "AppVersion": "3.2006.0"
   },
   {
     "AppName": "quickline tv",
@@ -38112,6 +39000,18 @@
     "AppVersion": "2.10.8"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6292091687",
+    "UserName": "Daveiu",
+    "Score": "1",
+    "Date": "2020-08-07T12:42:57-07:00",
+    "Title": "Seit über 1 Jahr Fehler nach Fehler",
+    "Content": "Ich bewerte die TV App von Salt TV. Die Entwicklung von dieser App geht so: 1 Fehler beheben und mit dem Release werden unzählige neue Bugs implementiert. Selten habe ich eine so unzuverlässig funktionierende App genutzt.",
+    "AppVersion": "3.2006.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -38134,6 +39034,18 @@
     "Title": "nichts geht",
     "Content": "weder twint, noch postfinance. ich glaube, die wissen nicht mal, was twint ist. wie kann man nur solches zeugs programmieren . zumindest eine gebrsuchsanlritung wär was. 💀",
     "AppVersion": "1.0.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6225299895",
+    "UserName": "Tobsen111111111111",
+    "Score": "2",
+    "Date": "2020-07-21T13:23:13-07:00",
+    "Title": "Immer wieder Ausfall",
+    "Content": "Oft kommt es zu Ausfällen. Seit 2 Tagen läuft bei mir mal wieder nichts. Vielleicht ist das ganze auch nicht wirklich kompatibel mit Apple TV, denn auf dem IPad/IPhone funktioniert es. Des Weiteren ist das Replay schrecklich und die Menüführung nicht intuitiv. Fazit: wenns nicht so günstig wäre, hätte ich schon lange gewechselt...",
+    "AppVersion": "3.2006.0"
   },
   {
     "AppName": "quickline tv",
@@ -38170,6 +39082,30 @@
     "Title": "Katastrophe",
     "Content": "Pers. Senderliste unbrauchbar! Sender anklicken, ein falscher Sender läuft...\nDieser Fehler besteht seit Monaten. \nIch würde Quickline nicht mehr wählen. Alternative wird geprüft.",
     "AppVersion": "2.10.8"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "6034533458",
+    "UserName": "Pmfri",
+    "Score": "1",
+    "Date": "2020-06-04T07:52:53-07:00",
+    "Title": "Schlecht!!",
+    "Content": "Die App für die Apple-TV und IPad ist betreffend Benutzerfreundlichkeit viel viel schlechter als andere bessere Apps wie Teleboy oder Zatoo. Trotzdem war ich im ersten Monat begeistert, denn es hatte einen tollen Kinosender im Basispaket. Jetzt hat Salt unangekündigt, sodass ich alle meine Aufnahmen verloren habe, diesen Kinosender vom Basispaket entfernt und er wird dafür im neuen „Premiun-Paket“ für 14.95/Monat angeboten. Telefonisch ist der Kundenservice nicht erreichbar.",
+    "AppVersion": "3.2006.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5987371771",
+    "UserName": "Dream-ZH",
+    "Score": "5",
+    "Date": "2020-05-24T03:37:27-07:00",
+    "Title": "Besser als Zattoo!",
+    "Content": "Ich bin Salt Fiber Kunde seit dem Anfang. Hatte nie irgendwelche Probleme. Die Salt-TV App läuft einwandfrei. Navigation sehr intuitiv und flüssig. Design seit dem Update sehr ansprechend. Bin zufriedener Kunde (bis jetzt 🤗). Update werden regelmässig und stillschweigend durchgeführt. Weiter so Salt!",
+    "AppVersion": "3.2006.0"
   },
   {
     "AppName": "quickline tv",
@@ -38304,6 +39240,30 @@
     "AppVersion": "2.10.8"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5786840885",
+    "UserName": "nosaltnoproblem",
+    "Score": "1",
+    "Date": "2020-04-09T10:01:51-07:00",
+    "Title": "N’est pas au point !",
+    "Content": "Forcé de constater que plus c’est chère mieux on est servi.\nJe suis passer de Swisscom TV à Salt fibre+tv, je n’ai gagné que des douleurs de tête.\nLes menus sont tout simplement horribles et pas du tout intuitifs, dépourvus de la plus basique ergonomie qui soit.\nIl arrive très souvent que lorsqu’on zap plusieurs chaînes à la suite ; l’écran se fige. Le menu replay n’est absolument pas adapté aux usagers lambdas.\nEt la télécommande, mon dieu mais c’est la pire invention de la marque californienne à la pomme !!!\nJe regrette vraiment d’avoir fait un abonnement chez eux, je vais probablement revenir chez Swisscom qui ont bien baissé leur prix depuis mars 2020.",
+    "AppVersion": "3.1937.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5772739520",
+    "UserName": "knoepfel",
+    "Score": "3",
+    "Date": "2020-04-06T14:20:07-07:00",
+    "Title": "Funktionierende App, keine Programminfos",
+    "Content": "Die App funktioniert bis anhin tadellos. Ein grosses Manko für mich ist aber die Tatsache, dass bei den Filmen keine Programminfos angezeigt werden „weitere Programminformationen sind nicht verfügbar“. Wäre toll, wenn dieser Fehler behoben werden könnte. \nEin Link bei den Filmen, beispielsweise zu Rottentomatoes oder IMDB, wäre natürlich super!",
+    "AppVersion": "3.1937.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -38340,6 +39300,18 @@
     "AppVersion": "2.10.8"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5732251065",
+    "UserName": "rubenwenger95",
+    "Score": "1",
+    "Date": "2020-03-29T12:20:41-07:00",
+    "Title": "Schrott TV",
+    "Content": "Absoluter Schrott! Stürzt alle 10Minuten ab. Bereue den Wechsel sehr",
+    "AppVersion": "3.1937.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -38352,6 +39324,18 @@
     "AppVersion": "2.10.8"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5665464689",
+    "UserName": "ramzisolomon",
+    "Score": "1",
+    "Date": "2020-03-15T13:26:45-07:00",
+    "Title": "Double play",
+    "Content": "It is quite unfortunate that this app makes it so difficult to navigate through the channels that one pays to watch. Then there’s the main bug of sounds from different channels on the app that play over each other. Frustrating. Annoying. Never solved.",
+    "AppVersion": "3.1937.0"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -38362,6 +39346,18 @@
     "Title": "Ewig wieder einloggen",
     "Content": "App ist einfach und relativ beschränkt, daher überrascht es, dass man sich permanent neu anmelden muss. \nZudem entsprechen die Abo-Angaben nicht der Werbung. Man findet auch nicht die Länderzonen.\nAlles in allem ziemlich nutzlos. Es ist einfacher Chrome zu verwenden, da ich dort das Passwort speichern kann.\n— Update 06.03.2020\nStabilität ist nun viel besser + 1 Stern. Aber man merkt halt, dass man ein low cost Produkt verwendet. Overall tut die App, was man erwarten würde. + 1 Stern\nDie Netzqualität im Inland wie Ausland ist eher schlecht, auch da ist man 2. Klasse bei Sunrise...",
     "AppVersion": "1.0.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5624150117",
+    "UserName": "von Lord",
+    "Score": "2",
+    "Date": "2020-03-06T06:49:02-07:00",
+    "Title": "TV APP furchtbar!!!",
+    "Content": "Handy APP ist ok, was aber gar nicht geht ist die TV App!!! Sowas schlechtes habe ich schon lange nicht mehr gesehen.\n\nWirklich schlecht programmiert, stürzt vielmals ab, ist unübersichtlich, Texte kaum lesbar, teils in Deutsch, teils in Englisch geschrieben. \nDie Menüführung total absurd, Replay kaum einstellbar... einfach ein Graus.\n\nWenn Ihr das Fiber Abo so extrem bewirbt, sollte auch die TV APP entsprechend schön daher kommen! \nNehmt euch doch einen anständigen Partner der euch das sauber programmiert und alle sind happy!\n\nPs: das Aufschalten des Fiber accounts hat reibungslos Funktioniert.",
+    "AppVersion": "3.1937.0"
   },
   {
     "AppName": "quickline tv",
@@ -38508,6 +39504,18 @@
     "AppVersion": "2.10.8"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5459552979",
+    "UserName": "fainadocet",
+    "Score": "1",
+    "Date": "2020-01-28T11:12:49-07:00",
+    "Title": "Male Male Malissimo",
+    "Content": "A causa di questa orrenda applicazione ho deciso di lasciare Salt come provider di internet e tv nonostante l’ottima offerta economica che propone. È talmente piena di bug e programmata male che ti fa perdere il piacere di guardare la tv, regalandoti in compenso, un nervosismo e odio a palate. Chiunque l’abbia creata dovrebbe cambiare mestiere!!!!",
+    "AppVersion": "3.1937.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -38544,6 +39552,18 @@
     "AppVersion": "2.10.8"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5375684464",
+    "UserName": "Lakewood1977",
+    "Score": "3",
+    "Date": "2020-01-08T02:38:48-07:00",
+    "Title": "Quelques bugs",
+    "Content": "Je n’ai rien contre l’interface. Mais je dois redémarrer quasi tous les jours la box car la liste des chaînes ne s’affiche plus...\nDe même, les fonctions « avance et retour rapide » fonctionnent très mal quand elles ne font pas planter tout le menu (redémarrage de la box nécessaire)\nPas de souci lorsque l’on visionne une chaîne en live.",
+    "AppVersion": "3.1937.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -38554,6 +39574,18 @@
     "Title": "Unbrauchbar",
     "Content": "Richtig schlechte App. Zeigt die banze Zeit unerwarteter Fehler an und man kann keine Sendung mer anschauen. Nach Filmen suchen kann man auch nicht mehr. Für was gibt es eine neue App die gar nocht funktioniert.",
     "AppVersion": "2.10.7"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5339875270",
+    "UserName": "Oesu",
+    "Score": "1",
+    "Date": "2019-12-30T11:48:01-07:00",
+    "Title": "Katastrophe",
+    "Content": "Wie kann die App so gut bewerted sein? Ich glaub Salt hat alle Mitarbeiter gezwungen 5 Sterne zu geben. 0 Sterne Option ist hier erforderlich...",
+    "AppVersion": "3.1937.0"
   },
   {
     "AppName": "quickline tv",
@@ -38652,6 +39684,18 @@
     "AppVersion": "2.10.7"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5218054005",
+    "UserName": "cstassi",
+    "Score": "2",
+    "Date": "2019-11-30T12:44:08-07:00",
+    "Title": "TV Guide mühsam",
+    "Content": "Wenn vergangene Sendungen zu ende sind unterbricht die Wiedergabe. Wenn man weiter schauen möchte fällt der Player „ins jetzt zurück“, mann muss die Tage und Sendungen wieder von neuem anwählen :-(",
+    "AppVersion": "3.1937.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -38664,6 +39708,18 @@
     "AppVersion": "2.10.7"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5169725847",
+    "UserName": "MeMyselfMery",
+    "Score": "1",
+    "Date": "2019-11-19T12:21:35-07:00",
+    "Title": "impossible d’enlever les contrôles",
+    "Content": "les boutons pause live etc ne disparaissent jamais en replay.\nbravo",
+    "AppVersion": "3.1937.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -38674,6 +39730,18 @@
     "Title": "Schlecht",
     "Content": "Mit perfekter 4G Verbindung 10s nach hinten = 15s ladezeit. Min. 4 Abstürze bis geladen. Diese App ist unbrauchbar schlecht.",
     "AppVersion": "2.10.7"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5124539322",
+    "UserName": "Fiber Salt",
+    "Score": "5",
+    "Date": "2019-11-11T12:15:29-07:00",
+    "Title": "Funktioniert bestens",
+    "Content": "Die Salt TV-App läuft einwandfrei. Schnelles Ansprechverhalten, einfache Navigation und umfassende Aufnahmefunktionen von überall zu jeder Zeit samt sieben Tage Replay zu einem tollen Preis sind eine Freude.",
+    "AppVersion": "3.1937.0"
   },
   {
     "AppName": "my yallo",
@@ -38722,6 +39790,18 @@
     "Title": "Katastophen EPG",
     "Content": "Die mobile-Tv App war super und dieser Nachfolger ist eine Katastrophe bez. Program Guide. Auf der neuen Box kann man das EPG umschalten, aber nicht bei dieser App.",
     "AppVersion": "2.10.7"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "5030559672",
+    "UserName": "lara.alexandra",
+    "Score": "5",
+    "Date": "2019-10-27T00:24:03-07:00",
+    "Title": "Grundsätzlich ok",
+    "Content": "Preis Leistung ist top und ich bin dankbar, dass mal jeman den Markt aufmischt. Alle Funktionen sind da, die man braucht. Man muss einfach wissen, wie man sie abrufen kann. Top Leistung für faire Preise, danke Salt!",
+    "AppVersion": "3.1937.0"
   },
   {
     "AppName": "quickline tv",
@@ -38844,6 +39924,18 @@
     "AppVersion": "2.10.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "4829548329",
+    "UserName": "DonGiovanni765",
+    "Score": "1",
+    "Date": "2019-09-23T13:00:23-07:00",
+    "Title": "Blackscreen",
+    "Content": "Ich hatte bereis aus dem vorherige Smartphone-Betriebssystem und danach ebenfalls beim TV schauen nach ca. 30 Sekunden einen Vlackscreen. Meiner Meinung nach ist dies ein Bug in der SaltTV-Applikation, den auf den anderen Geräten besteht das gleiche Problen. Dies geschieht über jeden beliebiegen Sender. Somit nur einen Stern.",
+    "AppVersion": "3.1920.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -38940,6 +40032,18 @@
     "AppVersion": "1.0.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "4424553254",
+    "UserName": "Just a little note mz",
+    "Score": "2",
+    "Date": "2019-07-07T04:22:21-07:00",
+    "Title": "it works but not always",
+    "Content": "we have to fallback on ipad as the apple tv solution often fails\nvery sad they don’t seem to know how to get the bugs out ...\nclient service difficult to reach \ngives only textbook answers",
+    "AppVersion": "3.1836.1"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -38998,6 +40102,42 @@
     "Title": "Nicht ausgereifte App",
     "Content": "Mein Passwort nimmt es nicht an obwohl ich nichts geändert habe. Und es zeigt es wäre falsch, und das ständig",
     "AppVersion": "1.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "4182269081",
+    "UserName": "Ernesto.W",
+    "Score": "1",
+    "Date": "2019-05-20T12:01:12-07:00",
+    "Title": "Bug, bugs, bugissime!",
+    "Content": "Comment est-ce qu’Apple tolère une app avec autant de bugs dans son univers! Ça devrait être banni!!!",
+    "AppVersion": "3.1836.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "4140620682",
+    "UserName": "NYCAndrewZH",
+    "Score": "3",
+    "Date": "2019-05-12T12:39:20-07:00",
+    "Title": "Italian Channels not in HD",
+    "Content": "Saddisfied overall. VERY disappointed that the major italian channels such as Canale 5 & Rai 1 are not available in HD. All other providers (Swisscom, Sunrise etc.) have this channels in HD. As Italian is one of the major languages in Switzerland it is crucial to offer this channels in HD as soon as possible! Hope this review will be perceived!",
+    "AppVersion": "3.1836.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "4138538707",
+    "UserName": "08Developer15",
+    "Score": "1",
+    "Date": "2019-05-12T04:17:08-07:00",
+    "Title": "No Binge Watching",
+    "Content": "Terrible App to watch TV on replay. You can’t just go back in time and start watching a channel. No, you have to select each show individually. To make the matter worse, it will always put you back to NOW in the timeline. Reached out to devs for an issue 6 months ago, no response. There is room for improvement here.",
+    "AppVersion": "3.1836.1"
   },
   {
     "AppName": "my yallo",
@@ -39060,6 +40200,18 @@
     "AppVersion": "2.10.2"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3993401581",
+    "UserName": "macrozone13",
+    "Score": "2",
+    "Date": "2019-04-10T00:18:42-07:00",
+    "Title": "Noch immer keine Serienaufnahme, kein sourround",
+    "Content": "Serienaufnahme und Sourroundsound wurden für Herbst letzen Jahres versprochen. Getan hat sich nichts.\n\nWeitere kritikpunkte:\n\n- schlechte Bildqualität (starke komprimierung)\n- Bedienungsschwächen (menu schliessen!)\n- suche nach einzelnen sendungen kann man vergessen, einzig der tv guide ist brauchbar",
+    "AppVersion": "3.1836.1"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -39070,6 +40222,18 @@
     "Title": "Stürzt ständig ab",
     "Content": "Sogar mit bester Internetverbindung stockt der Stream und die App stürzt ständig ab, auch auf dem iPad. Nicht brauchbar.",
     "AppVersion": "2.10.2"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3913211896",
+    "UserName": "Der Bildbeamte",
+    "Score": "2",
+    "Date": "2019-03-22T11:51:46-07:00",
+    "Title": "Noch viele Fehler",
+    "Content": "Guide und Tv Programm stimmen oft nicht überein. Im TV guide sind vergangene Sendungen kontrastreich, was noch kommt ist Grau sollte wohl umgekehrt sein.\nAlso, visuell gibts noch ein wenig zu tun",
+    "AppVersion": "3.1836.1"
   },
   {
     "AppName": "my yallo",
@@ -39084,6 +40248,30 @@
     "AppVersion": "1.0"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3856673130",
+    "UserName": "Desairem",
+    "Score": "3",
+    "Date": "2019-03-08T04:20:29-07:00",
+    "Title": "Vorspulen nicht so günstig",
+    "Content": "Eigentlich eine toll umgesetzte App, doch mit Apple TV ist es leider nicht möglich, schnell vorzuspulen, sodass man mehrere Minuten lang warten muss, bis man eine oder zwei Stunden vorgespult hat. Das Speichern von Lieblingssendern würde auch einen schnelleren Zugriff darauf ermöglichen. Und das Schliessen einer Sendung im Replay-Modus sollte den Zeitpunkt merken, sodass man später bequem weiterschauen kann.",
+    "AppVersion": "3.1836.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3838846856",
+    "UserName": "PPPhilllippp",
+    "Score": "1",
+    "Date": "2019-03-03T12:45:38-07:00",
+    "Title": "Schlechte Abstimmung...",
+    "Content": "...auf die Gesten der Apple TV Fernbedienung. Die angebotenen Gesten sind für das kleine Pad viel zu komplex, die Menüs bleiben häufig hängen, häufig kann auch zB aus dem Replay Modus nicht mehr in den Livemodus gewechselt werden. Wir haben uns von der App verabschiedet.",
+    "AppVersion": "3.1836.1"
+  },
+  {
     "AppName": "my yallo",
     "Provider": "yallo",
     "AppID": "1365009736",
@@ -39094,6 +40282,54 @@
     "Title": "Aufladen funktioniert nicht",
     "Content": "Bleibt hängen, keine ausgebauten Funktionen wie im Netz 😬",
     "AppVersion": "1.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3769780695",
+    "UserName": "HAE80",
+    "Score": "1",
+    "Date": "2019-02-14T11:12:04-07:00",
+    "Title": "Funktioniert nicht",
+    "Content": "Die App funktioniert nicht. \nDer Freundliche MA im Laden bestätigte dies!\nWieso stellt man überhaupt eine App ins Netz wenn man sich nicht mal einloggen kann???",
+    "AppVersion": "3.1836.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3762694530",
+    "UserName": "Marco6006",
+    "Score": "2",
+    "Date": "2019-02-12T12:29:42-07:00",
+    "Title": "Naja",
+    "Content": "Das App (ob TV oder Smartphone) und die Menüführung ist z.B. dem Teleboy App um Jahre hinterher!\nTop Filme/ beliebteste Tite werden teilweise 5-10 mal dargestellt, viele Abstürze, Favouritenliste ist nicht benutzerfreundlich, etc. Da müssen noch viele Stunden in die entwicklung fliessen...\nABER: für den Preis von Salt OK 🤷‍♂️",
+    "AppVersion": "3.1836.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3754711516",
+    "UserName": "AdamMiStr",
+    "Score": "3",
+    "Date": "2019-02-10T08:47:56-07:00",
+    "Title": "Funktioniert nicht gut mit der TV-Fernbedienung. Ärgerliches Banner",
+    "Content": "Ich verwende Salt Apple TV mit Phillips 4K. Ich ziehe es vor, meine TV-Fernbedienung zu verwenden. Salt.tv-App möchte jedoch nicht mit Up Down auf der Fernbedienung Kanal wechseln. Bitte korrigieren Sie das. Entfernen Sie jedes Mal, wenn Sie die App aktivieren, das lästige Banner. Ansonsten ist es gut aussehende App.",
+    "AppVersion": "3.1836.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3744030075",
+    "UserName": "Uzzi81",
+    "Score": "5",
+    "Date": "2019-02-07T11:01:09-07:00",
+    "Title": "Super App!",
+    "Content": "Funktioniert alles einwandfrei, vor allem zusammen mit dem Salt Fiber Abo.",
+    "AppVersion": "3.1836.1"
   },
   {
     "AppName": "quickline tv",
@@ -39118,6 +40354,42 @@
     "Title": "Login wird nicht gespeichert!",
     "Content": "Die App vergisst regelmässig das aktive Login und so muss dieses stets aufs Neue erfolgen.",
     "AppVersion": "1.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3633894982",
+    "UserName": "AwaxX69",
+    "Score": "5",
+    "Date": "2019-01-10T05:57:13-07:00",
+    "Title": "Top!",
+    "Content": "Tout est dans le titre !",
+    "AppVersion": "3.1836.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3633754464",
+    "UserName": "Qay..qay06",
+    "Score": "5",
+    "Date": "2019-01-10T05:14:19-07:00",
+    "Title": "Sehr innovative",
+    "Content": "Sehr innovative",
+    "AppVersion": "3.1836.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3616076645",
+    "UserName": "Berlin_im_Exil",
+    "Score": "2",
+    "Date": "2019-01-05T10:36:09-07:00",
+    "Title": "Stürzt immer ab",
+    "Content": "Eine Sendung mal ohne Stopper zu sehen ist quasi unmöglich. Ich bereue es, mein altes TV gekündigt zu haben.",
+    "AppVersion": "3.1836.1"
   },
   {
     "AppName": "my yallo",
@@ -39252,6 +40524,54 @@
     "AppVersion": "2.8.5"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3387316265",
+    "UserName": "David@AS",
+    "Score": "1",
+    "Date": "2018-11-06T05:01:23-07:00",
+    "Title": "Login impossible",
+    "Content": "Le login est impossible. J’ai ouvert un ticket et je n’ai reçu aucune réponse. Le service client n’est clairement pas à la hauteur!!",
+    "AppVersion": "3.1836.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3365864111",
+    "UserName": "buinbe",
+    "Score": "1",
+    "Date": "2018-10-31T12:00:23-07:00",
+    "Title": "Funktioniert nicht",
+    "Content": "Wenn ich meinen Benutzernamen und mein Passwort eingebe, kriege ich nur eine Fehlermeldung, dass eine Verbindung fehlt. Ich lass mich nicht dazu zwingen, SSO zu benutzen bei einer Firma, die so wenig von Datenschutz hält, dass sie Passwörter im Klartext herum schickt und einsehbar macht für ihren Kundendienst. Im mobilen Browser kann man Salt TV auch nicht benutzen. Einfach nur schlecht!",
+    "AppVersion": "3.1836.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3353228039",
+    "UserName": "santa_cat",
+    "Score": "5",
+    "Date": "2018-10-28T02:48:16-07:00",
+    "Title": "Need additional favorites list",
+    "Content": "I use 4 Appletv I need to have the possibility to get additional channel list ( parents, kids etc......)\n\nAll the rest work fine",
+    "AppVersion": "3.1836.0"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3341664009",
+    "UserName": "not supercard at all",
+    "Score": "4",
+    "Date": "2018-10-25T04:02:36-07:00",
+    "Title": "Serienaufnahmen fehlen",
+    "Content": "Leider sind die Serienaufnahmen nach wie vor nicht verfügbar.",
+    "AppVersion": "3.1836.0"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -39286,6 +40606,54 @@
     "Title": "Sehr ausbaufähig",
     "Content": "Aufnahmen können oft nicht abgespielt werden. Das Querformat im Vollbild ist gar kein Querformat des Handys (Mitteilungen rechts). Die Lupe im Menu kann nicht angetippt werden. Das Löschen einer einzelnen Aufnahme mühsamer als nötig. Alle diese Fehler unter anderen machen die App enttäuschend, zumal man für den Service bezahlt.",
     "AppVersion": "2.8.5"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3163857851",
+    "UserName": "Petteri76",
+    "Score": "3",
+    "Date": "2018-09-07T07:26:51-07:00",
+    "Title": "Needs improvement but okayish",
+    "Content": "Some annoying bugs:\n-closed caption subtitles dont work\n-live tv feature does not work on appletv\n-picture is quite soft in appletv, either let tv do the upscaling or apply sharpening.\n\nTakes bit of time to understand appletv controls, ipad version is more usable.",
+    "AppVersion": "3.12.5"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3149701658",
+    "UserName": "culmann",
+    "Score": "2",
+    "Date": "2018-09-03T12:44:00-07:00",
+    "Title": "Serienaufnahme....",
+    "Content": "Serienaufnahme gibt es immer noch nicht.",
+    "AppVersion": "3.12.5"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3059714274",
+    "UserName": "Tarik vogt",
+    "Score": "1",
+    "Date": "2018-08-13T10:58:40-07:00",
+    "Title": "Leider funktioniert es nicht",
+    "Content": "Obwohl Passwort geändert funtioniert es nicht. Schade... obwohl ich kunde beim Salt bin.",
+    "AppVersion": "3.12.5"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3058589384",
+    "UserName": "Scorner",
+    "Score": "2",
+    "Date": "2018-08-13T05:29:30-07:00",
+    "Title": "Aufnahmen anschauen geht nicht",
+    "Content": "Live TV top. Serien programmieren fehlt, und wenn ich eine Aufnahme anschauen will, muss ich die App mehrmals neu starten, damit das Video überhaupt lädt. Dürfte stabiler sein das Ganze.",
+    "AppVersion": "3.12.5"
   },
   {
     "AppName": "quickline tv",
@@ -39336,6 +40704,18 @@
     "AppVersion": "2.8.4"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "3037311201",
+    "UserName": "NewFontHater",
+    "Score": "2",
+    "Date": "2018-08-08T13:57:47-07:00",
+    "Title": "MTV ROCKS",
+    "Content": "Wo bleibt MTV Rocks? 😢 Bitte alle Sender auch in der App verfügbar schalten.",
+    "AppVersion": "3.12.5"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -39346,6 +40726,54 @@
     "Title": "Viele Fehlermeldungen und immer wieder Absturz",
     "Content": "Braucht lange bis TV Sender aufgestartet ist ! Bricht plötzlich wieder ab während der Sendung. viele Fehlermeldungen . Muss dringend verbessert werden !",
     "AppVersion": "2.6.12"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "2747425979",
+    "UserName": "r.u.v",
+    "Score": "4",
+    "Date": "2018-06-22T09:40:28-07:00",
+    "Title": "Gutes Angebot aber...",
+    "Content": "Für Fussball Fans bzw. live Sendungen nicht zu empfehlen.\nAlle Sender haben eine halbe Minute Verzögerung.. ob kabelgebunden oder über WLAN.\nZudem kann man die Sender nicht sortieren und das App ist nicht stabil nach Ruhezustand. \n\nIm grossen und ganzen aber nicht schlecht!!",
+    "AppVersion": "3.12.5"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "2739845395",
+    "UserName": "Sonja-xyz",
+    "Score": "4",
+    "Date": "2018-06-21T09:46:18-07:00",
+    "Title": "Bitte implementieren:",
+    "Content": "Wir vermissen die Serienaufnahme.",
+    "AppVersion": "3.12.5"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "2712103320",
+    "UserName": "...chi2...",
+    "Score": "3",
+    "Date": "2018-06-17T06:31:33-07:00",
+    "Title": "An sich toll...",
+    "Content": "...aber nervender bug rund um die Untertitel, die, sobald einmal aktiviert, trotz Ausschaltens immer wieder eingeblendet werden.",
+    "AppVersion": "3.11.3"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "2623880158",
+    "UserName": "Dsblm",
+    "Score": "4",
+    "Date": "2018-05-31T16:57:21-07:00",
+    "Title": "Serienaufnahmen",
+    "Content": "Bitte Serienaufnahmen hinzufügen dann wäre es perfekt!",
+    "AppVersion": "3.11.3"
   },
   {
     "AppName": "quickline tv",
@@ -39372,6 +40800,18 @@
     "AppVersion": "2.6.11"
   },
   {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "2551241910",
+    "UserName": "zorger",
+    "Score": "5",
+    "Date": "2018-05-15T09:42:14-07:00",
+    "Title": "Funktioniert bestens",
+    "Content": "Funktioniert ohne Probleme! Jetzt müsste nur noch der Kundensupport von Salt ebenso werden...",
+    "AppVersion": "3.11.3"
+  },
+  {
     "AppName": "quickline tv",
     "Provider": "quickline",
     "AppID": "1157724348",
@@ -39382,6 +40822,18 @@
     "Title": "Viel Luft nach oben",
     "Content": "Schwaches App, extrem viele Störungen und Abstürze. Enttäuschend, vor allem wenn man monatlich Geld für ein Abo zahlt.",
     "AppVersion": "2.6.11"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "2542631667",
+    "UserName": "Majestic187",
+    "Score": "5",
+    "Date": "2018-05-13T11:08:45-07:00",
+    "Title": "Super",
+    "Content": "Läuft einwandfrei!",
+    "AppVersion": "3.11.3"
   },
   {
     "AppName": "quickline tv",
@@ -39418,6 +40870,18 @@
     "Title": "Unbrauchbar!",
     "Content": "Die App ist schlicht unbrauchbar - stürzt ständig ab!",
     "AppVersion": "2.6.10"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "2388089467",
+    "UserName": "DJ Garfield",
+    "Score": "1",
+    "Date": "2018-04-05T14:29:16-07:00",
+    "Title": "Version Alpha",
+    "Content": "No time shift \nNo recurring schedules for TV shows \nRidiculous",
+    "AppVersion": "3.11.3"
   },
   {
     "AppName": "quickline tv",
