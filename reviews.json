@@ -1,5 +1,17 @@
 [
   {
+    "AppName": "mysunrise",
+    "Provider": "sunrise",
+    "AppID": "466738063",
+    "ReviewID": "14896491654",
+    "UserName": "j.harvey",
+    "Score": "1",
+    "Date": "2026-12-10T10:38:04-07:00",
+    "Title": "Miesester Service ever!",
+    "Content": "Noch nie so einen miserablen Support erlebt. Inkompetenz und Kosten, mehr ist da nicht zu erwarten.",
+    "AppVersion": "7.6.64"
+  },
+  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -1204,7 +1216,7 @@
     "Provider": "swisscom",
     "AppID": "798597407",
     "ReviewID": "14694751643",
-    "UserName": "Spieler 25.",
+    "UserName": "Zeder37",
     "Score": "1",
     "Date": "2026-10-21T14:07:15-07:00",
     "Title": "Genervt",
@@ -26973,18 +26985,6 @@
     "Date": "2023-10-16T08:46:12-07:00",
     "Title": "Funktioniert nicht - wie alle Sunrise Apps",
     "Content": "App lädt nicht - da steht „Hello“, danach weisser Screen. Einfach schade wenn ich ins MWeb gehen muss um das Cockpit zu sehen.",
-    "AppVersion": "7.6.3"
-  },
-  {
-    "AppName": "mysunrise",
-    "Provider": "sunrise",
-    "AppID": "466738063",
-    "ReviewID": "10481317101",
-    "UserName": "tomtutom",
-    "Score": "1",
-    "Date": "2023-10-16T06:33:11-07:00",
-    "Title": "Login funktioniert nicht",
-    "Content": "Seit mehreren Wochen ist Login nicht mehr möglich. Sms Code wird nicht versendet und Mail- Code kann nicht eingegeben werden, da das Feld dafür nicht aktiviert ist. \nDachte mit dem Update wäre das gelöst. Pustekuchen",
     "AppVersion": "7.6.3"
   },
   {
