@@ -1,5 +1,41 @@
 [
   {
+    "AppName": "mywingo",
+    "Provider": "wingo",
+    "AppID": "1673683621",
+    "ReviewID": "14902803092",
+    "UserName": "Dimple,Singh",
+    "Score": "2",
+    "Date": "2026-12-12T00:44:43-07:00",
+    "Title": "Netz",
+    "Content": "Schlechtes Netz",
+    "AppVersion": "12.0.1"
+  },
+  {
+    "AppName": "mywingo",
+    "Provider": "wingo",
+    "AppID": "1673683621",
+    "ReviewID": "14900651373",
+    "UserName": "uva35",
+    "Score": "5",
+    "Date": "2026-12-11T11:11:39-07:00",
+    "Title": "Super!",
+    "Content": "Sehr einfache und schnelle Installation",
+    "AppVersion": "12.0.1"
+  },
+  {
+    "AppName": "salt",
+    "Provider": "salt",
+    "AppID": "969561743",
+    "ReviewID": "14900580224",
+    "UserName": "dhcudz",
+    "Score": "5",
+    "Date": "2026-12-11T10:48:18-07:00",
+    "Title": "Abofalle❤️",
+    "Content": "unkündbar👍",
+    "AppVersion": "1.39.1"
+  },
+  {
     "AppName": "mysunrise",
     "Provider": "sunrise",
     "AppID": "466738063",
@@ -100,7 +136,7 @@
     "Provider": "wingo",
     "AppID": "1673683621",
     "ReviewID": "14875724678",
-    "UserName": "Schau ganz genau hin",
+    "UserName": "Hoppla und hoppls",
     "Score": "1",
     "Date": "2026-12-05T09:29:04-07:00",
     "Title": "Achtung Wingo Account kann gehackt werden…",
@@ -12888,18 +12924,6 @@
     "AppVersion": "7.6.23"
   },
   {
-    "AppName": "mysunrise",
-    "Provider": "sunrise",
-    "AppID": "466738063",
-    "ReviewID": "12460259144",
-    "UserName": "Markus Fo",
-    "Score": "1",
-    "Date": "2025-03-24T14:10:29-07:00",
-    "Title": "Sunrise nur eine Katastrophe",
-    "Content": "Finger weg von sunrise wenn alles geht ist es ok aber wenn man ein Problem eine totale Katastrophe man wird angelogen vom heldesk vom Kosovo und es funktioniert nichts",
-    "AppVersion": "7.6.23"
-  },
-  {
     "AppName": "blue tv",
     "Provider": "swisscom",
     "AppID": "798597407",
@@ -13558,18 +13582,6 @@
     "Title": "Perfekt",
     "Content": "Super App ,Dankeschön",
     "AppVersion": "6.59.1"
-  },
-  {
-    "AppName": "blue tv",
-    "Provider": "swisscom",
-    "AppID": "798597407",
-    "ReviewID": "12354911627",
-    "UserName": "mandrage01",
-    "Score": "3",
-    "Date": "2025-02-25T14:25:20-07:00",
-    "Title": "Papierkorb seit letztem Update durcheinander",
-    "Content": "Seit dem letzten Update sind die Anzahl Tage der Aufnahmen im Papierkorb bis zur endgültigen Löschung völlig willkürlich. Also die Angabe „Aufnahme wird in X Tagen gelöscht“. Die Anzahl Tage X stimmt hinten und vorne nicht mehr. Bitte gerne korrigieren. Danke!",
-    "AppVersion": "8.2.3"
   },
   {
     "AppName": "mysunrise",
@@ -26988,6 +27000,18 @@
     "AppVersion": "7.6.3"
   },
   {
+    "AppName": "mysunrise",
+    "Provider": "sunrise",
+    "AppID": "466738063",
+    "ReviewID": "10481317101",
+    "UserName": "tomtutom",
+    "Score": "1",
+    "Date": "2023-10-16T06:33:11-07:00",
+    "Title": "Login funktioniert nicht",
+    "Content": "Seit mehreren Wochen ist Login nicht mehr möglich. Sms Code wird nicht versendet und Mail- Code kann nicht eingegeben werden, da das Feld dafür nicht aktiviert ist. \nDachte mit dem Update wäre das gelöst. Pustekuchen",
+    "AppVersion": "7.6.3"
+  },
+  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -31918,6 +31942,18 @@
     "Title": "Okay",
     "Content": "Grundsätzlich ist Yallo super und günstig solange man keine Probleme hat.\n\nDer Kundenservice ist nur telefonisch und nur kostenpflichtig erreichbar. Chat Funktion seit Monaten deaktiviert… Und wirklich hilfsbereit ist der Kundendienst auch nicht, auf Rückrufe wartet man vergebens",
     "AppVersion": "3.1.7"
+  },
+  {
+    "AppName": "blue tv",
+    "Provider": "swisscom",
+    "AppID": "798597407",
+    "ReviewID": "9648364415",
+    "UserName": "Osqi81ld",
+    "Score": "1",
+    "Date": "2023-02-23T14:32:00-07:00",
+    "Title": "Schlechteste streaming app überhaupt",
+    "Content": "Störende Werbung während des Spieles, schlechte Verbindung, kein Zurückspulen bzw aufnahmen ohne zusätzliche kosten… nie wieder ein Abo",
+    "AppVersion": "6.3.5"
   },
   {
     "AppName": "yallo tv",
