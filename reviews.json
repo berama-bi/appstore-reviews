@@ -1,5 +1,77 @@
 [
   {
+    "AppName": "yallo tv",
+    "Provider": "yallo",
+    "AppID": "1569382476",
+    "ReviewID": "14906939033",
+    "UserName": "Michi Schweiz",
+    "Score": "4",
+    "Date": "2026-12-13T00:26:37-07:00",
+    "Title": "Homeacreen",
+    "Content": "Beim einschalten bitte wieder mit zuletzt gesehenen Sender starten, nicht mit Home.",
+    "AppVersion": "2.19.1"
+  },
+  {
+    "AppName": "salt tv",
+    "Provider": "salt",
+    "AppID": "1258680285",
+    "ReviewID": "14905362003",
+    "UserName": "TAP2001",
+    "Score": "2",
+    "Date": "2026-12-12T14:14:42-07:00",
+    "Title": "Funktion: Aufnahmen nach Serien sortieren entfernt",
+    "Content": "Bisher konnten die Aufnahmen nach «Serien» sortiert werden. Dadurch waren die verschiedenen Episoden, die über die Funktion «Serienaufnahmen» gespeichert wurden, übersichtlich gruppiert. Man konnte so einfach bei der nächsten Folge weiter schauen.\nMit dem neuen Layout wurde diese Kategorie leider entfernt. Das ist ein deutlicher Rückschritt in der Benutzerfreundlichkeit.\nWarum ist diese Funktion nicht mehr verfügbar?\nIch bitte Sie, die bisherige Kategorie «Serien» wieder einzuführen oder zumindest unter «Sortieren & Filtern» eine entsprechende Option anzubieten.",
+    "AppVersion": "3.2643.0"
+  },
+  {
+    "AppName": "blue tv",
+    "Provider": "swisscom",
+    "AppID": "798597407",
+    "ReviewID": "14904688040",
+    "UserName": "Murer121",
+    "Score": "1",
+    "Date": "2026-12-12T10:26:30-07:00",
+    "Title": "Richtig Schlecht..",
+    "Content": "Hab noch nie so eine schlechte TV App gesehen.. Die zusätzlich abonnierten Sender funktionieren nie und seit neustem hab ich bei Free TV Sendern kein Ton mehr. Nicht zu gebrauchen diese App!\n\nDa ist CHELSEA einmal am gewinnen, und dann kann ich mich nicht einloggen und das Spiel schlauen… BODENLOOOSSSS!!!!!!",
+    "AppVersion": "9.0.0"
+  },
+  {
+    "AppName": "blue tv",
+    "Provider": "swisscom",
+    "AppID": "798597407",
+    "ReviewID": "14904639275",
+    "UserName": "mandrage01",
+    "Score": "2",
+    "Date": "2026-12-12T10:11:33-07:00",
+    "Title": "Version 9.0.0 mit üblem Fehler",
+    "Content": "Bei Home, Aufnahmen oder Suche ist das Scroll-Verhalten futsch. Und zwar wenn man ganz nach unten scrollt, die ist jeweils der allerletzte Eintrag überdeckt und nicht mehr ganz oder überhaupt nicht mehr sichtbar.",
+    "AppVersion": "9.0.0"
+  },
+  {
+    "AppName": "mysunrise",
+    "Provider": "sunrise",
+    "AppID": "466738063",
+    "ReviewID": "14903989135",
+    "UserName": "Markus Fo",
+    "Score": "1",
+    "Date": "2026-12-12T07:09:02-07:00",
+    "Title": "Neues Updates alles",
+    "Content": "Wiederum ubertrifft sich sunrise neustes Upgrade alles Speicherung weg  !ist wie die aktie im Keller und nichts mehr wert",
+    "AppVersion": "7.6.64"
+  },
+  {
+    "AppName": "sunrise tv",
+    "Provider": "sunrise",
+    "AppID": "1292688012",
+    "ReviewID": "14903828433",
+    "UserName": "Alpentinu",
+    "Score": "3",
+    "Date": "2026-12-12T06:25:33-07:00",
+    "Title": "Zurückspulen eine Zumutung",
+    "Content": "Dass in einer rein-gezappten Sendung nicht direkt zurückgespult werden kann, sondern zuerst „Von Anfang an“ angespielt werden muss, ist einfach unerträglich….",
+    "AppVersion": "5.31.15512"
+  },
+  {
     "AppName": "mywingo",
     "Provider": "wingo",
     "AppID": "1673683621",
@@ -27000,18 +27072,6 @@
     "AppVersion": "7.6.3"
   },
   {
-    "AppName": "mysunrise",
-    "Provider": "sunrise",
-    "AppID": "466738063",
-    "ReviewID": "10481317101",
-    "UserName": "tomtutom",
-    "Score": "1",
-    "Date": "2023-10-16T06:33:11-07:00",
-    "Title": "Login funktioniert nicht",
-    "Content": "Seit mehreren Wochen ist Login nicht mehr möglich. Sms Code wird nicht versendet und Mail- Code kann nicht eingegeben werden, da das Feld dafür nicht aktiviert ist. \nDachte mit dem Update wäre das gelöst. Pustekuchen",
-    "AppVersion": "7.6.3"
-  },
-  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -31860,18 +31920,6 @@
     "AppVersion": "1.51.3"
   },
   {
-    "AppName": "blue tv",
-    "Provider": "swisscom",
-    "AppID": "798597407",
-    "ReviewID": "9668325252",
-    "UserName": "ji4rurbiufbuibwiurb",
-    "Score": "1",
-    "Date": "2023-03-01T08:14:57-07:00",
-    "Title": "UCL-Abzocke",
-    "Content": "Grösste Abzocke der Menschheitsgeschichte, nicht empfehlenswerrt.",
-    "AppVersion": "6.3.6"
-  },
-  {
     "AppName": "myswisscom",
     "Provider": "swisscom",
     "AppID": "444087594",
@@ -31942,18 +31990,6 @@
     "Title": "Okay",
     "Content": "Grundsätzlich ist Yallo super und günstig solange man keine Probleme hat.\n\nDer Kundenservice ist nur telefonisch und nur kostenpflichtig erreichbar. Chat Funktion seit Monaten deaktiviert… Und wirklich hilfsbereit ist der Kundendienst auch nicht, auf Rückrufe wartet man vergebens",
     "AppVersion": "3.1.7"
-  },
-  {
-    "AppName": "blue tv",
-    "Provider": "swisscom",
-    "AppID": "798597407",
-    "ReviewID": "9648364415",
-    "UserName": "Osqi81ld",
-    "Score": "1",
-    "Date": "2023-02-23T14:32:00-07:00",
-    "Title": "Schlechteste streaming app überhaupt",
-    "Content": "Störende Werbung während des Spieles, schlechte Verbindung, kein Zurückspulen bzw aufnahmen ohne zusätzliche kosten… nie wieder ein Abo",
-    "AppVersion": "6.3.5"
   },
   {
     "AppName": "yallo tv",
@@ -35206,18 +35242,6 @@
     "Title": "Problème technique",
     "Content": "Problème technique de l’application my Swisscom pour accéder à la boutique de l’application my Swisscom Pourquoi peut-on pas accéder à la boutique de my Swisscom depuis plusieurs semaines",
     "AppVersion": "11.2.1"
-  },
-  {
-    "AppName": "sunrise tv",
-    "Provider": "sunrise",
-    "AppID": "1292688012",
-    "ReviewID": "8850642768",
-    "UserName": "jaky Total kompliziert!,,",
-    "Score": "1",
-    "Date": "2022-07-07T11:17:44-07:00",
-    "Title": "Malfunzionamento",
-    "Content": "Funziona male, ogniqualvolta si deve riscrivere i codici che poi non funzionano!",
-    "AppVersion": "4.41.4613"
   },
   {
     "AppName": "yallo tv",
