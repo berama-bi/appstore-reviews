@@ -1,5 +1,17 @@
 [
   {
+    "AppName": "salt",
+    "Provider": "salt",
+    "AppID": "969561743",
+    "ReviewID": "14911760370",
+    "UserName": "Nabil1500",
+    "Score": "1",
+    "Date": "2026-12-14T04:42:45-07:00",
+    "Title": "Seher Seher schlecht Erfahrung",
+    "Content": "Mit my salt becommst Du immer",
+    "AppVersion": "1.39.1"
+  },
+  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -33792,18 +33804,6 @@
     "AppVersion": "4.44.5618"
   },
   {
-    "AppName": "myswisscom",
-    "Provider": "swisscom",
-    "AppID": "444087594",
-    "ReviewID": "9320392903",
-    "UserName": "rico5252",
-    "Score": "4",
-    "Date": "2022-11-23T06:45:29-07:00",
-    "Title": "Super",
-    "Content": "Die Chat-KI von Swisscom ist leider noch ziemlich dumm und nervig. Die Swisscom Mitarbeiter sind hingegen sehr freundlich und Probleme werden praktisch immer gut gelöst. Danke, weiter so.",
-    "AppVersion": "11.4.5"
-  },
-  {
     "AppName": "yallo tv",
     "Provider": "yallo",
     "AppID": "1569382476",
@@ -38398,6 +38398,18 @@
     "Title": "vor- und zurückspulen",
     "Content": "vermisse die funktion 10 oder 15 sek spulen zu können",
     "AppVersion": "3.2046.0"
+  },
+  {
+    "AppName": "myswisscom",
+    "Provider": "swisscom",
+    "AppID": "444087594",
+    "ReviewID": "6985583762",
+    "UserName": "Jumana elgahmi",
+    "Score": "1",
+    "Date": "2021-02-12T07:00:48-07:00",
+    "Title": "👎🏿👎🏿👎🏿👎🏿👎🏿",
+    "Content": "👎🏿👎🏿👎🏿👎🏿👎🏿",
+    "AppVersion": "10.1.7"
   },
   {
     "AppName": "salt tv",
