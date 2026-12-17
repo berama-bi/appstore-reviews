@@ -1,5 +1,29 @@
 [
   {
+    "AppName": "yallo tv",
+    "Provider": "yallo",
+    "AppID": "1569382476",
+    "ReviewID": "14917306543",
+    "UserName": "globsX",
+    "Score": "1",
+    "Date": "2026-12-15T12:00:17-07:00",
+    "Title": "Horror",
+    "Content": "Horror! Die Werbung wird trotzdem ausgespielt, obschon man dafür zahlt, sie nicht sehen zu müssen. Der Button «Werbung überspringen» ist reines Lotto. Die Leistung wird nicht erbracht. Alles springt ständig irgendwohin, total unübersichtlich. Wenn man die Fernbedienung nur berührt, ist man überall, aber nicht dort, wo man sein möchte. Wirkt, als hätte jemand wild drauflos gelayoutet und es danach noch absichtlich schlechter gemacht. Nicht brauchbar. Sobald der Vertrag ausläuft, tschüss!",
+    "AppVersion": "2.19.1"
+  },
+  {
+    "AppName": "myswisscom",
+    "Provider": "swisscom",
+    "AppID": "444087594",
+    "ReviewID": "14915580537",
+    "UserName": "rico5252",
+    "Score": "1",
+    "Date": "2026-12-15T03:28:01-07:00",
+    "Title": "Support schwach",
+    "Content": "Nur noch Chatbot Support und Callcenter im Ausland. Der Support bei Swisscom hat schon sehr nachgelassen. Da fragt man sich schon, warum man doppelt soviel bezahlt für seine Abos wie bei anderen Anbietern.",
+    "AppVersion": "11.35.6"
+  },
+  {
     "AppName": "salt",
     "Provider": "salt",
     "AppID": "969561743",
@@ -38398,18 +38422,6 @@
     "Title": "vor- und zurückspulen",
     "Content": "vermisse die funktion 10 oder 15 sek spulen zu können",
     "AppVersion": "3.2046.0"
-  },
-  {
-    "AppName": "myswisscom",
-    "Provider": "swisscom",
-    "AppID": "444087594",
-    "ReviewID": "6985583762",
-    "UserName": "Jumana elgahmi",
-    "Score": "1",
-    "Date": "2021-02-12T07:00:48-07:00",
-    "Title": "👎🏿👎🏿👎🏿👎🏿👎🏿",
-    "Content": "👎🏿👎🏿👎🏿👎🏿👎🏿",
-    "AppVersion": "10.1.7"
   },
   {
     "AppName": "salt tv",
